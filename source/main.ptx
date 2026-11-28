@@ -75,6 +75,7 @@
       <xi:include href="./activities/23-velocity-acceleration.ptx"/>
       <xi:include href="./activities/24-polynomial-antiderivative.ptx"/>
       <xi:include href="./activities/25-global-extreme-values.ptx"/>
+      <xi:include href="./activities/26-limit-definition-derivative.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>

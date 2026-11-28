@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Interactive lecture (not a discovery activity): the limit definition
+     of the derivative, then differentiability. Written as a worksheet so
+     the workspace attribute leaves room to copy steps from the board.
+     Tasks marked as board steps are filled in live.
+
+     Timing: this is a lot of lecture material. If the period runs long,
+     Section 3 (rational example) can be shortened to a quick board
+     demonstration, or the Section 4 reasoning task can be done verbally.
+
+     Answer key
+     Section 1: f(2) = 4, f(2+h) = 4 + 4h + h^2, difference quotient
+       (4h + h^2)/h = 4 + h for h not 0, limit 4, so f'(2) = 4.
+     Section 2: f(x+h) = x^2 + 2xh + h^2, quotient = 2x + h, limit 2x.
+     Section 3: f(x) = 1/(2x-3).
+       f(x+h) = 1/(2x+2h-3).
+       quotient = -2 / ((2x+2h-3)(2x-3)), limit -2/(2x-3)^2.
+     Section 5: f(1) = 3, left limit 3, right limit 3, so continuous at 1.
+       f'(x) = 2 for x lt 1 and 2x+1 for x gt 1. Left limit of f' is 2,
+       right limit of f' is 3. They differ, so f'(1) does not exist (corner). -->
+<worksheet xml:id="activity-derivative-definition">
+  <title>The Limit Definition of the Derivative</title>
+
+  <introduction>
+    <p>
+      We previously motivated the derivative function as a function that gives the slope of the tangent line.
+      Unfortunately, we cannot use a tangent line that we do not know to find a slope between two points, since we only know one point on the graph that the tangent line touches.
+      Instead, we use the ideas of limits and approximation.
+      Today we turn that idea into a precise definition, use it to compute derivatives, and see when it fails to produce one.
+    </p>
+  </introduction>
+
+  <exercise xml:id="ex-defderiv-secant" workspace="0in">
+    <title>Section 1: Approximating a slope with a limit</title>
+    <introduction>
+      <p>
+        We can find a slope between two points that both come from the function.
+        Using two points <m>(a,f(a))</m> and <m>(b,f(b))</m> on the graph of <m>y=f(x)</m>, the line joining these points is called a <term>secant line</term> or <term>chord</term>, and the slope of that line is called the <term>average rate of change</term>.
+        When the two points are close together, the secant line is very close to the tangent line, so the average rate of change approximates the value of the derivative.
+      </p>
+      <p>
+        We <em>define</em> the value of the derivative to be the limit of an average rate of change.
+        To find the slope of the tangent line at <m>x=a</m>, we use the points at <m>x=a</m> and <m>x=a+h</m>, where <m>h=b-a</m> is the displacement between the two points.
+        The approximation becomes better as <m>h \to 0</m>.
+      </p>
+
+      <assemblage>
+        <title>Definition of the Derivative at a Point</title>
+        <p>
+          <md>
+            <mrow>f'(a) = \lim_{h \to 0} \frac{f(a+h)-f(a)}{h}</mrow>
+          </md>
+        </p>
+        <p>
+          The fraction is the <term>difference quotient</term>
+          <m>\displaystyle \frac{\Delta f}{\Delta x} = \frac{f(a+h)-f(a)}{h}</m>.
+        </p>
+      </assemblage>
+
+      <p>
+        <em>Example.</em> For <m>f(x)=x^2</m>, use the definition of the derivative to find <m>f'(2)</m>.
+        Fill in each step from the board.
+      </p>
+    </introduction>
+    <task xml:id="task-defderiv-eval-a" workspace="0.75in">
+      <statement>
+        <p>Compute <m>f(2)</m>.</p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-eval-ah" workspace="1in">
+      <statement>
+        <p>Compute <m>f(2+h)</m>.</p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-quotient-a" workspace="1.5in">
+      <statement>
+        <p>
+          Write and simplify the difference quotient
+          <m>\displaystyle \frac{\Delta f}{\Delta x} = \frac{f(2+h)-f(2)}{h}</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-limit-a" workspace="1.25in">
+      <statement>
+        <p>
+          Compute <m>\displaystyle \lim_{h \to 0} \frac{\Delta f}{\Delta x}</m>, and state the value of <m>f'(2)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-defderiv-function" workspace="0in">
+    <title>Section 2: The derivative as a formula</title>
+    <introduction>
+      <p>
+        The same definition can be used to find a formula for <m>f'(x)</m>, using the variable <m>x</m> in place of the number <m>a</m>.
+      </p>
+
+      <assemblage>
+        <title>Definition of the Derivative Function</title>
+        <p>
+          <md>
+            <mrow>f'(x) = \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}</mrow>
+          </md>
+        </p>
+      </assemblage>
+
+      <p>
+        <em>Example.</em> For <m>f(x)=x^2</m>, use the definition of the derivative to find <m>f'(x)</m>.
+        Earlier we saw numerical evidence that the formula would be <m>f'(x)=2x</m>, but we had never proved that to be the formula.
+        Now we can.
+      </p>
+    </introduction>
+    <task xml:id="task-defderiv-fx" workspace="0.5in">
+      <statement>
+        <p>Write <m>f(x)</m>.</p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-expand" workspace="1in">
+      <statement>
+        <p>Expand <m>f(x+h)</m>.</p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-quotient-x" workspace="1.5in">
+      <statement>
+        <p>
+          Simplify the difference quotient
+          <m>\displaystyle \frac{f(x+h)-f(x)}{h}</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-limit-x" workspace="1.25in">
+      <statement>
+        <p>
+          Compute <m>\displaystyle \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}</m> to find <m>f'(x)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-defderiv-rational" workspace="0in">
+    <title>Section 3: Simple rational functions</title>
+    <introduction>
+      <p>
+        For a rational function, simplifying the difference quotient requires finding a common denominator.
+        The basic steps are the same as in the previous examples.
+      </p>
+      <p>
+        <em>Example.</em> For <m>f(x)=\dfrac{1}{2x-3}</m>, use the definition of the derivative to find <m>f'(x)</m>.
+      </p>
+    </introduction>
+    <task xml:id="task-defderiv-rational-eval" workspace="1in">
+      <statement>
+        <p>Write <m>f(x)</m> and <m>f(x+h)</m>.</p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-rational-quotient" workspace="2.5in">
+      <statement>
+        <p>
+          Write the difference quotient
+          <m>\displaystyle \frac{f(x+h)-f(x)}{h}</m>
+          and simplify it, using a common denominator.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-rational-limit" workspace="1.25in">
+      <statement>
+        <p>
+          Compute <m>\displaystyle \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}</m> to find <m>f'(x)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-defderiv-differentiable" workspace="0in">
+    <title>Section 4: Differentiability and continuity</title>
+    <introduction>
+      <p>
+        Because the derivative is defined by a limit, it is possible that the limit defining the derivative does not exist.
+        When the limit does exist, we say <m>f(x)</m> is <term>differentiable</term> at that point.
+        If the limit does not exist or is infinite, we say <m>f(x)</m> is not differentiable there.
+      </p>
+
+      <assemblage>
+        <title>Differentiable Implies Continuous</title>
+        <p>
+          If <m>f(x)</m> is differentiable at <m>x=a</m>, then <m>f(x)</m> must be continuous at <m>x=a</m>.
+        </p>
+      </assemblage>
+    </introduction>
+    <task xml:id="task-defderiv-continuity-reason" workspace="2in">
+      <statement>
+        <p>
+          Reasoning for the theorem.
+          Suppose <m>f(a) \ne \lim_{x \to a} f(x)</m>.
+          Record the reasoning from the board about what happens to the difference quotient <m>\dfrac{\Delta f}{\Delta x}</m> at <m>x=a</m> as <m>\Delta x=h</m> approaches <m>0</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-continuity-examples" workspace="2in">
+      <statement>
+        <p>
+          Copy the example graphs from the board showing a point where <m>f(a)</m> does not match the limit.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-defderiv-corners" workspace="0in">
+    <title>Section 5: Corners and piecewise functions</title>
+    <introduction>
+      <p>
+        If <m>f(x)</m> is continuous, it still might not be differentiable if the difference quotient itself has different left and right limits.
+      </p>
+
+      <assemblage>
+        <title>One-Sided Derivatives</title>
+        <p>
+          <md>
+            <mrow>f'_+(a) \amp = \lim_{h \to 0^+} \frac{\Delta f}{\Delta x} \amp \amp \text{(the right derivative)}</mrow>
+            <mrow>f'_-(a) \amp = \lim_{h \to 0^-} \frac{\Delta f}{\Delta x} \amp \amp \text{(the left derivative)}</mrow>
+          </md>
+        </p>
+      </assemblage>
+
+      <p>
+        <m>f(x)</m> is differentiable at <m>x=a</m> if and only if the left and right derivatives match.
+        If <m>f(x)</m> has a corner at a point, then the left and right derivatives will have different values.
+        This typically happens with piecewise functions.
+      </p>
+      <p>
+        At interior points of a piece of a piecewise function, <m>f'(x)</m> is just the derivative of the formula being used.
+        At breakpoints, we need to check two things.
+      </p>
+      <ol marker="1.">
+        <li>
+          <p>
+            Is <m>f(x)</m> continuous at <m>x=a</m>?
+            Compare <m>f(a)</m>, <m>\lim_{x \to a^+} f(x)</m>, and <m>\lim_{x \to a^-} f(x)</m>.
+            They all must match for <m>f(x)</m> to be continuous.
+          </p>
+        </li>
+        <li>
+          <p>
+            Do the left and right derivatives match at <m>x=a</m>?
+            Compare <m>\lim_{x \to a^+} f'(x)</m> and <m>\lim_{x \to a^-} f'(x)</m>.
+            If <m>f(x)</m> was continuous and these agree, then <m>f'(a)</m> has that limiting slope value.
+            Otherwise <m>f'(a)</m> does not exist.
+          </p>
+        </li>
+      </ol>
+      <p>
+        <em>Example.</em> Consider
+        <md>
+          <mrow>f(x) = \begin{cases} 2x+1, \amp x \lt 1, \\ x^2+x+1, \amp x \ge 1. \end{cases}</mrow>
+        </md>
+        Decide whether <m>f'(1)</m> exists.
+      </p>
+    </introduction>
+    <task xml:id="task-defderiv-piecewise-continuity" workspace="2in">
+      <statement>
+        <p>
+          Check continuity at <m>x=1</m>: compare <m>f(1)</m>, <m>\lim_{x \to 1^+} f(x)</m>, and <m>\lim_{x \to 1^-} f(x)</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-piecewise-slopes" workspace="2in">
+      <statement>
+        <p>
+          Check the slopes: find <m>f'(x)</m> on each piece, then compare <m>\lim_{x \to 1^+} f'(x)</m> and <m>\lim_{x \to 1^-} f'(x)</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-defderiv-piecewise-conclusion" workspace="1in">
+      <statement>
+        <p>
+          State your conclusion about <m>f'(1)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>
