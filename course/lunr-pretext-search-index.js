@@ -1693,6 +1693,204 @@ var ptx_lunr_docs = [
   "body": " Section 4: Finding the range and global extremes   For each function and set below, answer the following.  Find , factor it, and list the critical points that lie inside the set.  Find the -value at each of those critical points. Then find the -value (a function value or a limit) at each boundary point.  Use these -values to state the range of the function on the set.  State whether there is a global maximum and whether there is a global minimum. If so, give the value and the -value where it occurs.        on the interval .       on the interval .       on the interval . Compare your answers with the first task. What changed when the end points were removed?       on the interval .       on the interval . Be careful about which critical points belong to the set.       on the set . The boundary of this set is the behavior of as and as , so use limits at infinity for those -values. Is the local maximum a global maximum?    "
 },
 {
+  "id": "activity-derivative-definition",
+  "level": "1",
+  "url": "activity-derivative-definition.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "The Limit Definition of the Derivative",
+  "body": " The Limit Definition of the Derivative   We previously motivated the derivative function as a function that gives the slope of the tangent line. Unfortunately, we cannot use a tangent line that we do not know to find a slope between two points, since we only know one point on the graph that the tangent line touches. Instead, we use the ideas of limits and approximation. Today we turn that idea into a precise definition, use it to compute derivatives, and see when it fails to produce one.    Section 1: Approximating a slope with a limit   We can find a slope between two points that both come from the function. Using two points and on the graph of , the line joining these points is called a secant line or chord , and the slope of that line is called the average rate of change . When the two points are close together, the secant line is very close to the tangent line, so the average rate of change approximates the value of the derivative.  We define the value of the derivative to be the limit of an average rate of change. To find the slope of the tangent line at , we use the points at and , where is the displacement between the two points. The approximation becomes better as .   Definition of the Derivative at a Point     The fraction is the difference quotient  .    Example. For , use the definition of the derivative to find . Fill in each step from the board.     Compute .      Compute .      Write and simplify the difference quotient .      Compute , and state the value of .      Section 2: The derivative as a formula   The same definition can be used to find a formula for , using the variable in place of the number .   Definition of the Derivative Function       Example. For , use the definition of the derivative to find . Earlier we saw numerical evidence that the formula would be , but we had never proved that to be the formula. Now we can.     Write .      Expand .      Simplify the difference quotient .      Compute to find .      Section 3: Simple rational functions   For a rational function, simplifying the difference quotient requires finding a common denominator. The basic steps are the same as in the previous examples.   Example. For , use the definition of the derivative to find .     Write and .      Write the difference quotient and simplify it, using a common denominator.      Compute to find .      Section 4: Differentiability and continuity   Because the derivative is defined by a limit, it is possible that the limit defining the derivative does not exist. When the limit does exist, we say is differentiable at that point. If the limit does not exist or is infinite, we say is not differentiable there.   Differentiable Implies Continuous  If is differentiable at , then must be continuous at .      Reasoning for the theorem. Suppose . Record the reasoning from the board about what happens to the difference quotient at as approaches .      Copy the example graphs from the board showing a point where does not match the limit.      Section 5: Corners and piecewise functions   If is continuous, it still might not be differentiable if the difference quotient itself has different left and right limits.   One-Sided Derivatives       is differentiable at if and only if the left and right derivatives match. If has a corner at a point, then the left and right derivatives will have different values. This typically happens with piecewise functions.  At interior points of a piece of a piecewise function, is just the derivative of the formula being used. At breakpoints, we need to check two things.    Is continuous at ? Compare , , and . They all must match for to be continuous.    Do the left and right derivatives match at ? Compare and . If was continuous and these agree, then has that limiting slope value. Otherwise does not exist.     Example. Consider Decide whether exists.     Check continuity at : compare , , and .      Check the slopes: find on each piece, then compare and .      State your conclusion about .     "
+},
+{
+  "id": "ex-defderiv-secant",
+  "level": "2",
+  "url": "activity-derivative-definition.html#ex-defderiv-secant",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Section 1: Approximating a slope with a limit.",
+  "body": " Section 1: Approximating a slope with a limit   We can find a slope between two points that both come from the function. Using two points and on the graph of , the line joining these points is called a secant line or chord , and the slope of that line is called the average rate of change . When the two points are close together, the secant line is very close to the tangent line, so the average rate of change approximates the value of the derivative.  We define the value of the derivative to be the limit of an average rate of change. To find the slope of the tangent line at , we use the points at and , where is the displacement between the two points. The approximation becomes better as .   Definition of the Derivative at a Point     The fraction is the difference quotient  .    Example. For , use the definition of the derivative to find . Fill in each step from the board.     Compute .      Compute .      Write and simplify the difference quotient .      Compute , and state the value of .    "
+},
+{
+  "id": "ex-defderiv-function",
+  "level": "2",
+  "url": "activity-derivative-definition.html#ex-defderiv-function",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "Section 2: The derivative as a formula.",
+  "body": " Section 2: The derivative as a formula   The same definition can be used to find a formula for , using the variable in place of the number .   Definition of the Derivative Function       Example. For , use the definition of the derivative to find . Earlier we saw numerical evidence that the formula would be , but we had never proved that to be the formula. Now we can.     Write .      Expand .      Simplify the difference quotient .      Compute to find .    "
+},
+{
+  "id": "ex-defderiv-rational",
+  "level": "2",
+  "url": "activity-derivative-definition.html#ex-defderiv-rational",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "Section 3: Simple rational functions.",
+  "body": " Section 3: Simple rational functions   For a rational function, simplifying the difference quotient requires finding a common denominator. The basic steps are the same as in the previous examples.   Example. For , use the definition of the derivative to find .     Write and .      Write the difference quotient and simplify it, using a common denominator.      Compute to find .    "
+},
+{
+  "id": "ex-defderiv-differentiable",
+  "level": "2",
+  "url": "activity-derivative-definition.html#ex-defderiv-differentiable",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "Section 4: Differentiability and continuity.",
+  "body": " Section 4: Differentiability and continuity   Because the derivative is defined by a limit, it is possible that the limit defining the derivative does not exist. When the limit does exist, we say is differentiable at that point. If the limit does not exist or is infinite, we say is not differentiable there.   Differentiable Implies Continuous  If is differentiable at , then must be continuous at .      Reasoning for the theorem. Suppose . Record the reasoning from the board about what happens to the difference quotient at as approaches .      Copy the example graphs from the board showing a point where does not match the limit.    "
+},
+{
+  "id": "ex-defderiv-corners",
+  "level": "2",
+  "url": "activity-derivative-definition.html#ex-defderiv-corners",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "Section 5: Corners and piecewise functions.",
+  "body": " Section 5: Corners and piecewise functions   If is continuous, it still might not be differentiable if the difference quotient itself has different left and right limits.   One-Sided Derivatives       is differentiable at if and only if the left and right derivatives match. If has a corner at a point, then the left and right derivatives will have different values. This typically happens with piecewise functions.  At interior points of a piece of a piecewise function, is just the derivative of the formula being used. At breakpoints, we need to check two things.    Is continuous at ? Compare , , and . They all must match for to be continuous.    Do the left and right derivatives match at ? Compare and . If was continuous and these agree, then has that limiting slope value. Otherwise does not exist.     Example. Consider Decide whether exists.     Check continuity at : compare , , and .      Check the slopes: find on each piece, then compare and .      State your conclusion about .    "
+},
+{
+  "id": "handout-derivative-rules",
+  "level": "1",
+  "url": "handout-derivative-rules.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Derivative Rules",
+  "body": " Derivative Rules   The limit definition of the derivative is too slow to use on every formula we meet. In Using Limit Rules we avoided the - definition by building complicated limits from the limits of simpler pieces. We do the same thing here. This handout gives the rules for finding the derivative of a sum, a constant multiple, a product, a reciprocal, a quotient, and a composition, and it shows the full reasoning behind each one. You are not expected to reproduce these proofs. You are expected to know the rules, to know that each one has a reason, and to understand the idea of that reason.    The Common Setup  For every rule except the last one, we start with two functions and for which we already know the derivatives and . We want a formula for the derivative of a new function built from and .   Notation for Changes  For a fixed value of and a step , define the changes .  Rearranging gives two substitutions that we will use repeatedly: .   The statement that and are known is the statement that these two limits are given to us: . For each new function, the derivative is the limit of its difference quotient, so we rewrite that difference quotient using , , and , and then use the limit rules.  In all of these limits, is fixed and only changes. This means and behave like constants as .  We need one more fact, which comes from the limit rules.   Changes Shrink to Zero   If exists, then . Likewise, if exists, then .    Since in a difference quotient, we can write . By the limit rule for products, . The same argument works for .    In words, a function with a derivative has no jumps at that point, because the output change disappears as the input change disappears. That is, a function must be continuous at any point where exists.    The Sum Rule   Sum Rule        Let . The difference quotient of uses , so . By the limit rule for sums, .      The Constant Multiple Rule   Constant Multiple Rule   For any constant , .    Let . Then , so . By the limit rule for constant multiples, .     Subtraction  Taking and then applying the sum rule gives the difference rule .     The Product Rule  A product is where it becomes tempting to guess that is just . The proof shows why that guess fails.   Product Rule        Let . Substituting and , and multiplying out, . Subtracting removes the first term, so .  Now take the limit of each of the three terms, using the limit rules for sums and products. The functions and do not depend on , so they act as constants. The first two terms have limits and . For the third term, by while , so . Therefore .     Where the Two Terms Come From  The product changes because changes while stays put, and because changes while stays put. Those are the terms and . The term is the change from both changing together, and it is so small compared with that it disappears in the limit.     The Reciprocal Rule   Reciprocal Rule   If , then .    Let . Then . Subtracting the two fractions over a common denominator, . Dividing by gives the difference quotient .  Now take the limit. The first factor has limit . By , , so . Since , the limit rule for reciprocals and products applies to the second factor, and its limit is . Therefore .      The Quotient Rule   Quotient Rule   If , then .     No New Limit Needed  As with the limit rule for quotients, this rule follows from earlier rules because is the product of with the reciprocal .    Write . The product rule, with as the second function, gives . The reciprocal rule supplies the last derivative, so . The second line rewrites the first fraction with the common denominator .     The Chain Rule  The chain rule is for a composition  , where the output of is the input of . The setup is different from the previous rules, and we will not attempt a careful proof, because the careful version is tedious. Instead we use an idea about how small changes are passed along from one function to the next.   Step 1: the inner function. Let . When changes by , the value of changes by . By the definition of the derivative, is approximately when is small. Rearranging that approximation gives . We can read this as follows: the derivative is an amplification factor that tells us how large a change in results from a small change in .   Step 2: the outer function. Let . The same reasoning applies to , with as its input. The derivative is the amplification factor from a small change in to the resulting change in : .   Step 3: pass the change along. Substitute the result of Step 1 into the result of Step 2. A change is amplified by to become , and that change is amplified by to become : .   Step 4: compare with the composition. Now think of the composition as one function . The derivative is the single amplification factor from a change in to the change in , so . Both and are the factor multiplying in an approximation for the same , and the approximations become exact as . The two factors must therefore agree.   Chain Rule   If has a derivative at and has a derivative at , then .    In words, the derivative of a composition is the derivative of the outer function, evaluated at the inner function, times the derivative of the inner function. In the notation of this section, the rule says .   Using the Chain Rule   Find the derivative of .    The inner function is and the outer function is . Their derivatives are and . Evaluating at the inner function and multiplying by , .      Summary of the Rules   Derivative Rules      Sum Rule:       Constant Multiple Rule:  for any constant      Product Rule:       Reciprocal Rule:       Quotient Rule:       Chain Rule:         "
+},
+{
+  "id": "thm-change-goes-to-zero",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-change-goes-to-zero",
+  "type": "Theorem",
+  "number": "64",
+  "title": "Changes Shrink to Zero.",
+  "body": " Changes Shrink to Zero   If exists, then . Likewise, if exists, then .    Since in a difference quotient, we can write . By the limit rule for products, . The same argument works for .   "
+},
+{
+  "id": "handout-derivative-rules-3-8",
+  "level": "2",
+  "url": "handout-derivative-rules.html#handout-derivative-rules-3-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "continuous "
+},
+{
+  "id": "thm-derivative-sum",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-derivative-sum",
+  "type": "Theorem",
+  "number": "65",
+  "title": "Sum Rule.",
+  "body": " Sum Rule        Let . The difference quotient of uses , so . By the limit rule for sums, .   "
+},
+{
+  "id": "thm-derivative-constant-multiple",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-derivative-constant-multiple",
+  "type": "Theorem",
+  "number": "66",
+  "title": "Constant Multiple Rule.",
+  "body": " Constant Multiple Rule   For any constant , .    Let . Then , so . By the limit rule for constant multiples, .   "
+},
+{
+  "id": "handout-derivative-rules-5-3",
+  "level": "2",
+  "url": "handout-derivative-rules.html#handout-derivative-rules-5-3",
+  "type": "Remark",
+  "number": "67",
+  "title": "Subtraction.",
+  "body": " Subtraction  Taking and then applying the sum rule gives the difference rule .  "
+},
+{
+  "id": "thm-derivative-product",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-derivative-product",
+  "type": "Theorem",
+  "number": "68",
+  "title": "Product Rule.",
+  "body": " Product Rule        Let . Substituting and , and multiplying out, . Subtracting removes the first term, so .  Now take the limit of each of the three terms, using the limit rules for sums and products. The functions and do not depend on , so they act as constants. The first two terms have limits and . For the third term, by while , so . Therefore .   "
+},
+{
+  "id": "handout-derivative-rules-6-4",
+  "level": "2",
+  "url": "handout-derivative-rules.html#handout-derivative-rules-6-4",
+  "type": "Remark",
+  "number": "69",
+  "title": "Where the Two Terms Come From.",
+  "body": " Where the Two Terms Come From  The product changes because changes while stays put, and because changes while stays put. Those are the terms and . The term is the change from both changing together, and it is so small compared with that it disappears in the limit.  "
+},
+{
+  "id": "thm-derivative-reciprocal",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-derivative-reciprocal",
+  "type": "Theorem",
+  "number": "70",
+  "title": "Reciprocal Rule.",
+  "body": " Reciprocal Rule   If , then .    Let . Then . Subtracting the two fractions over a common denominator, . Dividing by gives the difference quotient .  Now take the limit. The first factor has limit . By , , so . Since , the limit rule for reciprocals and products applies to the second factor, and its limit is . Therefore .   "
+},
+{
+  "id": "thm-derivative-quotient",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-derivative-quotient",
+  "type": "Theorem",
+  "number": "71",
+  "title": "Quotient Rule.",
+  "body": " Quotient Rule   If , then .   "
+},
+{
+  "id": "handout-derivative-rules-8-3",
+  "level": "2",
+  "url": "handout-derivative-rules.html#handout-derivative-rules-8-3",
+  "type": "Remark",
+  "number": "72",
+  "title": "No New Limit Needed.",
+  "body": " No New Limit Needed  As with the limit rule for quotients, this rule follows from earlier rules because is the product of with the reciprocal .  "
+},
+{
+  "id": "handout-derivative-rules-8-4",
+  "level": "2",
+  "url": "handout-derivative-rules.html#handout-derivative-rules-8-4",
+  "type": "Proof",
+  "number": "1",
+  "title": "",
+  "body": " Write . The product rule, with as the second function, gives . The reciprocal rule supplies the last derivative, so . The second line rewrites the first fraction with the common denominator .  "
+},
+{
+  "id": "handout-derivative-rules-9-3",
+  "level": "2",
+  "url": "handout-derivative-rules.html#handout-derivative-rules-9-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "amplification factor "
+},
+{
+  "id": "thm-derivative-chain",
+  "level": "2",
+  "url": "handout-derivative-rules.html#thm-derivative-chain",
+  "type": "Theorem",
+  "number": "73",
+  "title": "Chain Rule.",
+  "body": " Chain Rule   If has a derivative at and has a derivative at , then .   "
+},
+{
+  "id": "ex-handout-chain-sample",
+  "level": "2",
+  "url": "handout-derivative-rules.html#ex-handout-chain-sample",
+  "type": "Example",
+  "number": "74",
+  "title": "Using the Chain Rule.",
+  "body": " Using the Chain Rule   Find the derivative of .    The inner function is and the outer function is . Their derivatives are and . Evaluating at the inner function and multiplying by , .   "
+},
+{
+  "id": "assemblage-derivative-rules-summary-2",
+  "level": "2",
+  "url": "handout-derivative-rules.html#assemblage-derivative-rules-summary-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sum Rule: Constant Multiple Rule: Product Rule: Reciprocal Rule: Quotient Rule: Chain Rule: "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
