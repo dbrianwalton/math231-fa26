@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Practice activity: the derivative rules together with the chain rule.
+     The only power rule assumed at the start is for positive integers
+     and for the square root. Section 1 recovers positive powers from the
+     product rule, Section 2 gets negative powers from the reciprocal
+     rule, Section 3 practices product and quotient rules, Section 4 is
+     the chain rule, and Section 5 combines rules.
+
+     Timing: this is likely long for one period. Candidates to trim are
+     task-chain-linear-inner, the x^4 task in Section 1, and the
+     concavity question in task-chain-second-derivative.
+
+     Answer key
+     Section 1: x^3 = x^2 x gives 2x(x) + x^2(1) = 3x^2.
+       x^4 = x^3 x gives 3x^2(x) + x^3(1) = 4x^3.
+     Section 2: x^(-5) = 1/x^5 gives -5x^4/x^10 = -5x^(-6).
+     Section 3
+       f' = (2x+3)(x^2-4x-2) + (x^2+3x)(2x-4) = 4x^3 - 3x^2 - 28x - 6.
+       g' = (x^2-2x-3)/(x-1)^2 = (x-3)(x+1)/(x-1)^2.
+       g is negative on (-inf,1), positive on (1,inf). No roots.
+       g' is positive on (-inf,-1), negative on (-1,1) and (1,3),
+       positive on (3,inf). Local maximum g(-1) = -2, local minimum
+       g(3) = 6. Vertical asymptote x = 1.
+     Section 4
+       (x^2+1)^2: both methods give 4x(x^2+1).
+       (2x+3)^7: 14(2x+3)^6.
+       (x^2-4x)^(-3): -3(x^2-4x)^(-4)(2x-4) = -6(x-2)/(x^2-4x)^4.
+       (3x-2)^(1/2): 3/(2 sqrt(3x-2)) for x greater than 2/3.
+     Section 5
+       x^2(2x+1)^4: 2x(2x+1)^4 + 8x^2(2x+1)^3 = 2x(2x+1)^3(6x+1).
+       g'' = 8/(x-1)^3. g is concave down on (-inf,1) and concave up
+       on (1,inf). -->
+<worksheet xml:id="activity-chain-rule">
+  <title>Powers and the Chain Rule</title>
+
+  <introduction>
+    <p>
+      In <xref ref="handout-derivative-rules" text="title"/> we collected the rules for differentiating sums, constant multiples, products, reciprocals, quotients, and compositions.
+      Today we practice using them.
+      The only power rule we have officially is for positive integer powers and for the square root <m>x^{1/2}</m>.
+      We first see how the other rules support the power rule, and then we focus on the chain rule.
+    </p>
+  </introduction>
+
+  <exercise xml:id="ex-chain-power-product" workspace="0in">
+    <title>Section 1: Powers from the product rule</title>
+    <introduction>
+      <p>
+        A positive integer power is a repeated product, so the product rule can build the power rule one step at a time.
+        For example, <m>x^2 = x \cdot x</m>, and so
+        <md>
+          <mrow>\frac{d}{dx}\left[ x^2 \right] \amp = \frac{d}{dx}\left[ x \right] \cdot x + x \cdot \frac{d}{dx}\left[ x \right]</mrow>
+          <mrow>\amp = (1)(x) + (x)(1)</mrow>
+          <mrow>\amp = 2x</mrow>
+        </md>.
+      </p>
+      <p>
+        Each new power can now use the result before it.
+      </p>
+    </introduction>
+    <task xml:id="task-chain-power-cube" workspace="1in">
+      <statement>
+        <p>
+          Write <m>x^3 = x^2 \cdot x</m> and use the product rule to find <m>\dfrac{d}{dx}\left[ x^3 \right]</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-chain-power-fourth" workspace="1in">
+      <statement>
+        <p>
+          Write <m>x^4 = x^3 \cdot x</m> and use the product rule to find <m>\dfrac{d}{dx}\left[ x^4 \right]</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-chain-power-negative" workspace="0in">
+    <title>Section 2: Negative powers from the reciprocal rule</title>
+    <introduction>
+      <p>
+        A negative integer power is the reciprocal of a positive power.
+        For example, <m>x^{-3} = \dfrac{1}{x^3}</m>, so the reciprocal rule gives, for <m>x \ne 0</m>,
+        <md>
+          <mrow>\frac{d}{dx}\left[ x^{-3} \right] \amp = \frac{d}{dx}\left[ \frac{1}{x^3} \right]</mrow>
+          <mrow>\amp = -\frac{3x^2}{(x^3)^2}</mrow>
+          <mrow>\amp = -\frac{3x^2}{x^6}</mrow>
+          <mrow>\amp = -3x^{-4}</mrow>
+        </md>.
+        This is the same pattern as the power rule: bring down the exponent, then subtract <m>1</m> from it.
+      </p>
+
+      <assemblage>
+        <title>The Power Rules We Know</title>
+        <p>
+          For any integer <m>n</m> (with <m>x \ne 0</m> when <m>n</m> is negative),
+          <md>
+            <mrow>\frac{d}{dx}\left[ x^n \right] = n x^{n-1}</mrow>
+          </md>.
+        </p>
+        <p>
+          For the square root, with <m>x \gt 0</m>,
+          <md>
+            <mrow>\frac{d}{dx}\left[ x^{1/2} \right] = \frac{1}{2} x^{-1/2} = \frac{1}{2\sqrt{x}}</mrow>
+          </md>.
+        </p>
+      </assemblage>
+    </introduction>
+    <task xml:id="task-chain-power-reciprocal" workspace="1in">
+      <statement>
+        <p>
+          Use the reciprocal rule to find <m>\dfrac{d}{dx}\left[ x^{-5} \right]</m>, and check that your answer agrees with the power rule.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-chain-product-quotient" workspace="0in">
+    <title>Section 3: Product and quotient rule practice</title>
+    <introduction>
+      <p>
+        Identify the two formulas being multiplied or divided, and find the derivative of each one before putting the rule together.
+      </p>
+    </introduction>
+    <task xml:id="task-chain-practice-product" workspace="1.5in">
+      <statement>
+        <p>
+          Use the product rule to find <m>f'(x)</m> for <m>f(x)=(x^2+3x)(x^2-4x-2)</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-chain-practice-quotient" workspace="0in">
+      <introduction>
+        <p>
+          Let <m>g(x)=\dfrac{x^2+3}{x-1}</m>.
+        </p>
+      </introduction>
+      <task xml:id="task-chain-quotient-derivative" workspace="1.5in">
+        <statement>
+          <p>
+            Use the quotient rule to find <m>g'(x)</m>.
+            Simplify the numerator and factor it completely.
+          </p>
+        </statement>
+      </task>
+      <task xml:id="task-chain-quotient-signs-g" workspace="1.25in">
+        <statement>
+          <p>
+            Make a sign chart for <m>g(x)</m>.
+          </p>
+        </statement>
+      </task>
+      <task xml:id="task-chain-quotient-signs-gprime" workspace="1.5in">
+        <statement>
+          <p>
+            Make a sign chart for <m>g'(x)</m>.
+            Where is <m>g(x)</m> increasing, where is it decreasing, and where does it have a local maximum or a local minimum?
+          </p>
+        </statement>
+      </task>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-chain-composition" workspace="0in">
+    <title>Section 4: The chain rule</title>
+    <introduction>
+      <p>
+        The chain rule is for a <term>composition</term>, where the output of an inner function is the input of an outer function.
+      </p>
+
+      <assemblage>
+        <title>The Chain Rule</title>
+        <p>
+          For <m>y=f(g(x))</m>, write <m>u=g(x)</m>, so that <m>y=f(u)</m>.
+          Then
+          <md>
+            <mrow>\frac{dy}{dx} = f'(u) \cdot g'(x) = \frac{dy}{du} \cdot \frac{du}{dx}</mrow>
+          </md>.
+        </p>
+      </assemblage>
+
+      <p>
+        For each composition, state the inner function <m>u</m> and the outer function <m>y=f(u)</m>, find <m>\dfrac{dy}{du}</m> and <m>\dfrac{du}{dx}</m>, and then write <m>\dfrac{dy}{dx}</m> in terms of <m>x</m>.
+      </p>
+    </introduction>
+    <task xml:id="task-chain-two-ways" workspace="0in">
+      <introduction>
+        <p>
+          Let <m>y=(x^2+1)^2</m>.
+          Split your group into two pairs.
+          Each pair does one part, then compare your results.
+        </p>
+      </introduction>
+      <task xml:id="task-chain-two-ways-product" workspace="1.5in">
+        <statement>
+          <p>
+            Write <m>y=(x^2+1)(x^2+1)</m> and find <m>\dfrac{dy}{dx}</m> with the product rule.
+          </p>
+        </statement>
+      </task>
+      <task xml:id="task-chain-two-ways-chain" workspace="1.5in">
+        <statement>
+          <p>
+            Find <m>\dfrac{dy}{dx}</m> with the chain rule.
+          </p>
+        </statement>
+      </task>
+    </task>
+    <task xml:id="task-chain-linear-inner" workspace="1.25in">
+      <statement>
+        <p>
+          <m>y=(2x+3)^7</m>
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-chain-negative-power" workspace="1.5in">
+      <statement>
+        <p>
+          <m>\displaystyle y=\frac{1}{(x^2-4x)^3}</m>
+        </p>
+        <p>
+          Instead of using the reciprocal rule, first rewrite <m>y</m> as a power so that it is a composition.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-chain-square-root" workspace="1.5in">
+      <statement>
+        <p>
+          <m>y=\sqrt{3x-2}</m>
+        </p>
+        <p>
+          First rewrite <m>y</m> as a composition with a power.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-chain-combined" workspace="0in">
+    <title>Section 5: Combining rules</title>
+    <introduction>
+      <p>
+        Many formulas need more than one rule.
+        Decide which operation is performed <em>last</em> when you evaluate the formula.
+        That operation tells you which rule to use first.
+      </p>
+    </introduction>
+    <task xml:id="task-chain-product-with-chain" workspace="2in">
+      <statement>
+        <p>
+          Find <m>\dfrac{d}{dx}\left[ x^2(2x+1)^4 \right]</m>, and factor your answer.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-chain-second-derivative" workspace="2in">
+      <statement>
+        <p>
+          In Section 3 you analyzed <m>g(x)=\dfrac{x^2+3}{x-1}</m> and found
+          <m>\displaystyle g'(x)=\frac{x^2-2x-3}{(x-1)^2}</m>.
+        </p>
+        <ol marker="a.">
+          <li><p>Differentiate <m>g'(x)</m> to find <m>g''(x)</m>, and simplify.</p></li>
+          <li><p>Use the sign of <m>g''(x)</m> to decide where the graph of <m>g(x)</m> is concave up and where it is concave down.</p></li>
+        </ol>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>
