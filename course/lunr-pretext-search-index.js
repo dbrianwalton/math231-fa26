@@ -1891,6 +1891,60 @@ var ptx_lunr_docs = [
   "body": "Sum Rule: Constant Multiple Rule: Product Rule: Reciprocal Rule: Quotient Rule: Chain Rule: "
 },
 {
+  "id": "activity-chain-rule",
+  "level": "1",
+  "url": "activity-chain-rule.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Powers and the Chain Rule",
+  "body": " Powers and the Chain Rule   In we collected the rules for differentiating sums, constant multiples, products, reciprocals, quotients, and compositions. Today we practice using them. The only power rule we have officially is for positive integer powers and for the square root . We first see how the other rules support the power rule, and then we focus on the chain rule.    Section 1: Powers from the product rule   A positive integer power is a repeated product, so the product rule can build the power rule one step at a time. For example, , and so .  Each new power can now use the result before it.     Write and use the product rule to find .      Write and use the product rule to find .      Section 2: Negative powers from the reciprocal rule   A negative integer power is the reciprocal of a positive power. For example, , so the reciprocal rule gives, for , . This is the same pattern as the power rule: bring down the exponent, then subtract from it.   The Power Rules We Know  For any integer (with when is negative), .  For the square root, with , .      Use the reciprocal rule to find , and check that your answer agrees with the power rule.      Section 3: Product and quotient rule practice   Identify the two formulas being multiplied or divided, and find the derivative of each one before putting the rule together.     Use the product rule to find for .      Let .     Use the quotient rule to find . Simplify the numerator and factor it completely.      Make a sign chart for .      Make a sign chart for . Where is increasing, where is it decreasing, and where does it have a local maximum or a local minimum?       Section 4: The chain rule   The chain rule is for a composition , where the output of an inner function is the input of an outer function.   The Chain Rule  For , write , so that . Then .   For each composition, state the inner function and the outer function , find and , and then write in terms of .     Let . Split your group into two pairs. Each pair does one part, then compare your results.     Write and find with the product rule.      Find with the chain rule.                 Instead of using the reciprocal rule, first rewrite as a power so that it is a composition.         First rewrite as a composition with a power.      Section 5: Combining rules   Many formulas need more than one rule. Decide which operation is performed last when you evaluate the formula. That operation tells you which rule to use first.     Find , and factor your answer.      In Section 3 you analyzed and found .   Differentiate to find , and simplify.  Use the sign of to decide where the graph of is concave up and where it is concave down.      "
+},
+{
+  "id": "ex-chain-power-product",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-power-product",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Section 1: Powers from the product rule.",
+  "body": " Section 1: Powers from the product rule   A positive integer power is a repeated product, so the product rule can build the power rule one step at a time. For example, , and so .  Each new power can now use the result before it.     Write and use the product rule to find .      Write and use the product rule to find .    "
+},
+{
+  "id": "ex-chain-power-negative",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-power-negative",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "Section 2: Negative powers from the reciprocal rule.",
+  "body": " Section 2: Negative powers from the reciprocal rule   A negative integer power is the reciprocal of a positive power. For example, , so the reciprocal rule gives, for , . This is the same pattern as the power rule: bring down the exponent, then subtract from it.   The Power Rules We Know  For any integer (with when is negative), .  For the square root, with , .      Use the reciprocal rule to find , and check that your answer agrees with the power rule.    "
+},
+{
+  "id": "ex-chain-product-quotient",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-product-quotient",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "Section 3: Product and quotient rule practice.",
+  "body": " Section 3: Product and quotient rule practice   Identify the two formulas being multiplied or divided, and find the derivative of each one before putting the rule together.     Use the product rule to find for .      Let .     Use the quotient rule to find . Simplify the numerator and factor it completely.      Make a sign chart for .      Make a sign chart for . Where is increasing, where is it decreasing, and where does it have a local maximum or a local minimum?     "
+},
+{
+  "id": "ex-chain-composition",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-composition",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "Section 4: The chain rule.",
+  "body": " Section 4: The chain rule   The chain rule is for a composition , where the output of an inner function is the input of an outer function.   The Chain Rule  For , write , so that . Then .   For each composition, state the inner function and the outer function , find and , and then write in terms of .     Let . Split your group into two pairs. Each pair does one part, then compare your results.     Write and find with the product rule.      Find with the chain rule.                 Instead of using the reciprocal rule, first rewrite as a power so that it is a composition.         First rewrite as a composition with a power.    "
+},
+{
+  "id": "ex-chain-combined",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-combined",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "Section 5: Combining rules.",
+  "body": " Section 5: Combining rules   Many formulas need more than one rule. Decide which operation is performed last when you evaluate the formula. That operation tells you which rule to use first.     Find , and factor your answer.      In Section 3 you analyzed and found .   Differentiate to find , and simplify.  Use the sign of to decide where the graph of is concave up and where it is concave down.     "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
