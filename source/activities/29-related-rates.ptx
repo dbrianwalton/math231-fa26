@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Practice activity: derivative rules with unspecified functions, and
+     an introduction to related rates.
+     Section 1 mixes formulas built from powers and polynomials with
+     unspecified functions f, g. Section 2 treats A = pi r^2 with both
+     quantities as functions of time. Section 3 is the puddle problem.
+     Section 4 is a per capita quantity that needs the quotient rule.
+
+     Timing: this is likely long for one period. Candidates to trim are
+     task-related-mixed-values, task-related-puddle-larger, and
+     task-related-capita-wrong-rule.
+
+     Answer key
+     Section 1
+       a. h' = 2x f(x) + x^2 f'(x) + 3x^2 g'(x^3).
+       b. h' = (f'(x)(2x+3) - 2 f(x)) / (2x+3)^2.
+       c. h' = 2 pi g(x) g'(x).
+       d. h'(2) = 2(2)f(2) + 4 f'(2) + 3(4) g'(8) = 12 - 4 + 60 = 68.
+     Section 2
+       dA/dt = 2 pi r dr/dt. dr/dt is in cm/s, dA/dt is in cm^2/s.
+     Section 3
+       Known: dA/dt = 10 and r = 5. Unknown: dr/dt.
+       10 = 2 pi (5) dr/dt, so dr/dt = 1/pi, about 0.32 cm/s.
+       Substituting r = 5 first gives A = 25 pi, a constant, so dA/dt = 0,
+       which contradicts the given rate of 10.
+       At r = 20: dr/dt = 10/(40 pi) = 1/(4 pi), about 0.08 cm/s. The
+       radius grows more slowly as the puddle gets larger.
+     Section 4
+       dc/dt = (F' P - F P') / P^2.
+       c = 6000000/20000 = 300 kg per person per year.
+       dc/dt = (150000(20000) - 6000000(800)) / 20000^2
+             = (3.0e9 - 4.8e9) / 4.0e8 = -4.5 kg per person per year^2.
+       F gains 150000/6000000 = 2.5 percent per year and P gains
+       800/20000 = 4 percent per year. P grows faster in proportion.
+       F'/P' = 150000/800 = 187.5, which is positive, so it cannot
+       describe a decreasing per capita quantity. -->
+<worksheet xml:id="activity-related-rates">
+  <title>Mixing Derivative Rules and Related Rates</title>
+
+  <introduction>
+    <p>
+      So far we have used the derivative rules on formulas where we know every function.
+      Often we only know that some quantity is a function without knowing its formula.
+      We first practice using the rules on formulas that mix powers and polynomials with unspecified functions.
+      Then we see that the same ideas let us compare how quickly several quantities change at the same moment, when they are all changing with time.
+    </p>
+  </introduction>
+
+  <exercise xml:id="ex-related-mixed-rules" workspace="0in">
+    <title>Section 1: Rules with unspecified functions</title>
+    <introduction>
+      <p>
+        In this section <m>f</m>, <m>g</m>, and <m>h</m> are differentiable functions that we have no formula for.
+        We differentiate every power and polynomial piece completely, and we leave a derivative of an unspecified function as <m>f'(x)</m> or <m>g'(x)</m>.
+      </p>
+      <p>
+        When an unspecified function has a formula inside it, the chain rule applies.
+        For example,
+        <md>
+          <mrow>\frac{d}{dx}\left[ f(x^2) \right] = f'(x^2) \cdot 2x</mrow>
+        </md>,
+        where <m>f'(x^2)</m> means the derivative function <m>f'</m> evaluated at the input <m>x^2</m>.
+      </p>
+      <p>
+        For each function below, decide which operation is performed <em>last</em> when you evaluate the formula.
+        That operation tells you which rule to use first.
+      </p>
+    </introduction>
+    <task xml:id="task-related-mixed-product-chain" workspace="1.5in">
+      <statement>
+        <p>
+          <m>h(x) = x^2 f(x) + g(x^3)</m>
+        </p>
+        <p>
+          Find <m>h'(x)</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-mixed-quotient" workspace="1.5in">
+      <statement>
+        <p>
+          <m>\displaystyle h(x) = \frac{f(x)}{2x+3}</m>
+        </p>
+        <p>
+          Find <m>h'(x)</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-mixed-circle" workspace="1in">
+      <statement>
+        <p>
+          <m>h(x) = \pi \left( g(x) \right)^2</m>
+        </p>
+        <p>
+          Find <m>h'(x)</m>.
+          The inner function is <m>g(x)</m> and the outer function is a power.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-mixed-values" workspace="1.25in">
+      <statement>
+        <p>
+          Let <m>h(x) = x^2 f(x) + g(x^3)</m> again, and suppose that
+          <m>f(2) = 3</m>, <m>f'(2) = -1</m>, and <m>g'(8) = 5</m>.
+          Find <m>h'(2)</m>.
+          Which value of <m>g'</m> do you need, and why?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-related-time-functions" workspace="0in">
+    <title>Section 2: Quantities that change with time</title>
+    <introduction>
+      <p>
+        The area of a circle is a function of its radius, <m>A = \pi r^2</m>.
+        Now imagine a circle that is growing.
+        At each moment in time <m>t</m> the circle has some radius <m>r(t)</m> and some area <m>A(t)</m>, so both are functions of time, and the relationship still holds at every moment:
+        <md>
+          <mrow>A(t) = \pi \left( r(t) \right)^2</mrow>
+        </md>.
+        We usually suppress the <m>(t)</m> and just write <m>A = \pi r^2</m>.
+      </p>
+
+      <assemblage>
+        <title>Differentiating with Respect to Time</title>
+        <p>
+          If <m>q</m> is a quantity that depends on time, then <m>\dfrac{dq}{dt}</m> is its rate of change with respect to time.
+          Because <m>q</m> is the inner function, the chain rule gives
+          <md>
+            <mrow>\frac{d}{dt}\left[ q^n \right] = n q^{n-1} \cdot \frac{dq}{dt}</mrow>
+          </md>.
+        </p>
+        <p>
+          An equation relating several quantities is true at every moment, so we may differentiate both sides of it with respect to <m>t</m>.
+        </p>
+      </assemblage>
+    </introduction>
+    <task xml:id="task-related-time-area" workspace="1.25in">
+      <statement>
+        <p>
+          Differentiate both sides of <m>A = \pi r^2</m> with respect to <m>t</m> to find <m>\dfrac{dA}{dt}</m>.
+          Compare your result with your answer for <m>h(x) = \pi \left( g(x) \right)^2</m> in Section 1.
+          Which part of the new formula plays the role of <m>g(x)</m>, and which part plays the role of <m>g'(x)</m>?
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-time-units" workspace="0.75in">
+      <statement>
+        <p>
+          Suppose <m>r</m> is measured in centimeters and <m>t</m> is measured in seconds.
+          What are the units of <m>\dfrac{dr}{dt}</m>?
+          What are the units of <m>\dfrac{dA}{dt}</m>?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-related-puddle" workspace="0in">
+    <title>Section 3: A growing puddle</title>
+    <introduction>
+      <p>
+        A puddle of water is forming so that it makes a perfect circle.
+        Water is being added so that the area of the puddle is increasing at a rate of <m>10\ \text{cm}^2/\text{s}</m>.
+        We want to know how fast the radius is increasing at the moment when the puddle has a radius of <m>5\ \text{cm}</m>.
+      </p>
+
+      <assemblage>
+        <title>Solving a Related Rates Problem</title>
+        <p>
+          <ol>
+            <li><p>Name the quantities that change with time, and write down which rates are given and which rate is asked for.</p></li>
+            <li><p>Write an equation relating the quantities that is true at every moment.</p></li>
+            <li><p>Differentiate both sides with respect to <m>t</m>.</p></li>
+            <li><p>Only now substitute the values at the moment of interest, and solve for the unknown rate.</p></li>
+          </ol>
+        </p>
+      </assemblage>
+    </introduction>
+    <task xml:id="task-related-puddle-known" workspace="1in">
+      <statement>
+        <p>
+          Write the given rate and the requested rate using derivative notation, and write down the value of the radius at the moment of interest.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-puddle-solve" workspace="1.5in">
+      <statement>
+        <p>
+          Use your equation from Section 2 to find the rate of change of the radius at the moment when the radius is <m>5\ \text{cm}</m>.
+          Include units.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-puddle-early-sub" workspace="1in">
+      <statement>
+        <p>
+          Suppose a classmate substitutes <m>r = 5</m> into <m>A = \pi r^2</m> <em>before</em> differentiating.
+          What would they get for <m>\dfrac{dA}{dt}</m>?
+          Explain why this does not match the situation.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-puddle-larger" workspace="1in">
+      <statement>
+        <p>
+          Find the rate of change of the radius at the moment when the radius is <m>20\ \text{cm}</m>.
+          Why does it make sense that this is smaller than your previous answer, even though the area is growing at the same rate?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-related-per-capita" workspace="0in">
+    <title>Section 4: A per capita quantity</title>
+    <introduction>
+      <p>
+        A town tracks its total food consumption and its population.
+        Let <m>F(t)</m> be the total food consumed by the town in a year, measured in kilograms, and let <m>P(t)</m> be the number of people living in the town, where <m>t</m> is measured in years.
+        The <term>per capita</term> consumption is the amount of food consumed per person per year,
+        <md>
+          <mrow>c = \frac{F}{P}</mrow>
+        </md>.
+        Here <m>F</m>, <m>P</m>, and <m>c</m> are all functions of time.
+        In this town, both the total food consumed and the population are increasing.
+      </p>
+    </introduction>
+    <task xml:id="task-related-capita-formula" workspace="1in">
+      <statement>
+        <p>
+          Differentiate both sides of <m>c = \dfrac{F}{P}</m> with respect to <m>t</m>.
+          Use <m>\dfrac{dF}{dt}</m> and <m>\dfrac{dP}{dt}</m> in your answer.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-capita-values" workspace="0in">
+      <introduction>
+        <p>
+          At a certain moment the town has the following values.
+        </p>
+        <ul>
+          <li><p><m>P = 20{,}000</m> people, and the population is increasing at <m>800</m> people per year.</p></li>
+          <li><p><m>F = 6{,}000{,}000</m> kg per year, and the total is increasing at <m>150{,}000</m> kg per year each year.</p></li>
+        </ul>
+      </introduction>
+      <task xml:id="task-related-capita-value-now" workspace="0.75in">
+        <statement>
+          <p>
+            Find the per capita consumption <m>c</m> at this moment.
+          </p>
+        </statement>
+      </task>
+      <task xml:id="task-related-capita-rate-now" workspace="1.5in">
+        <statement>
+          <p>
+            Find <m>\dfrac{dc}{dt}</m> at this moment, with units.
+            Is the per capita consumption increasing or decreasing?
+          </p>
+        </statement>
+      </task>
+    </task>
+    <task xml:id="task-related-capita-relative" workspace="1.25in">
+      <statement>
+        <p>
+          Both the total food and the population are increasing, but the amount per person is decreasing.
+          Find what fraction of its current value each of <m>F</m> and <m>P</m> is gaining per year, and use those two fractions to explain why.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-related-capita-wrong-rule" workspace="1in">
+      <statement>
+        <p>
+          A classmate claims that <m>\dfrac{dc}{dt} = \dfrac{dF/dt}{dP/dt}</m>.
+          Compute this quantity with the values above.
+          How can you tell from the sign of the result that the claim cannot be right?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>

@@ -78,6 +78,7 @@
       <xi:include href="./activities/26-limit-definition-derivative.ptx"/>
       <xi:include href="./activities/27-derivative-rules.ptx"/>
       <xi:include href="./activities/28-chain-rule.ptx"/>
+      <xi:include href="./activities/29-related-rates.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
