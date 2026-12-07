@@ -1891,6 +1891,105 @@ var ptx_lunr_docs = [
   "body": "Sum Rule: Constant Multiple Rule: Product Rule: Reciprocal Rule: Quotient Rule: Chain Rule: "
 },
 {
+  "id": "activity-chain-rule",
+  "level": "1",
+  "url": "activity-chain-rule.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Powers and the Chain Rule",
+  "body": " Powers and the Chain Rule   In we collected the rules for differentiating sums, constant multiples, products, reciprocals, quotients, and compositions. Today we practice using them. The only power rule we have officially is for positive integer powers and for the square root . We first see how the other rules support the power rule, and then we focus on the chain rule.    Section 1: Powers from the product rule   A positive integer power is a repeated product, so the product rule can build the power rule one step at a time. For example, , and so .  Each new power can now use the result before it.     Write and use the product rule to find .      Write and use the product rule to find .      Section 2: Negative powers from the reciprocal rule   A negative integer power is the reciprocal of a positive power. For example, , so the reciprocal rule gives, for , . This is the same pattern as the power rule: bring down the exponent, then subtract from it.   The Power Rules We Know  For any integer (with when is negative), .  For the square root, with , .      Use the reciprocal rule to find , and check that your answer agrees with the power rule.      Section 3: Product and quotient rule practice   Identify the two formulas being multiplied or divided, and find the derivative of each one before putting the rule together.     Use the product rule to find for .      Let .     Use the quotient rule to find . Simplify the numerator and factor it completely.      Make a sign chart for .      Make a sign chart for . Where is increasing, where is it decreasing, and where does it have a local maximum or a local minimum?       Section 4: The chain rule   The chain rule is for a composition , where the output of an inner function is the input of an outer function.   The Chain Rule  For , write , so that . Then .   For each composition, state the inner function and the outer function , find and , and then write in terms of .     Let . Split your group into two pairs. Each pair does one part, then compare your results.     Write and find with the product rule.      Find with the chain rule.                 Instead of using the reciprocal rule, first rewrite as a power so that it is a composition.         First rewrite as a composition with a power.      Section 5: Combining rules   Many formulas need more than one rule. Decide which operation is performed last when you evaluate the formula. That operation tells you which rule to use first.     Find , and factor your answer.      In Section 3 you analyzed and found .   Differentiate to find , and simplify.  Use the sign of to decide where the graph of is concave up and where it is concave down.      "
+},
+{
+  "id": "ex-chain-power-product",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-power-product",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Section 1: Powers from the product rule.",
+  "body": " Section 1: Powers from the product rule   A positive integer power is a repeated product, so the product rule can build the power rule one step at a time. For example, , and so .  Each new power can now use the result before it.     Write and use the product rule to find .      Write and use the product rule to find .    "
+},
+{
+  "id": "ex-chain-power-negative",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-power-negative",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "Section 2: Negative powers from the reciprocal rule.",
+  "body": " Section 2: Negative powers from the reciprocal rule   A negative integer power is the reciprocal of a positive power. For example, , so the reciprocal rule gives, for , . This is the same pattern as the power rule: bring down the exponent, then subtract from it.   The Power Rules We Know  For any integer (with when is negative), .  For the square root, with , .      Use the reciprocal rule to find , and check that your answer agrees with the power rule.    "
+},
+{
+  "id": "ex-chain-product-quotient",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-product-quotient",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "Section 3: Product and quotient rule practice.",
+  "body": " Section 3: Product and quotient rule practice   Identify the two formulas being multiplied or divided, and find the derivative of each one before putting the rule together.     Use the product rule to find for .      Let .     Use the quotient rule to find . Simplify the numerator and factor it completely.      Make a sign chart for .      Make a sign chart for . Where is increasing, where is it decreasing, and where does it have a local maximum or a local minimum?     "
+},
+{
+  "id": "ex-chain-composition",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-composition",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "Section 4: The chain rule.",
+  "body": " Section 4: The chain rule   The chain rule is for a composition , where the output of an inner function is the input of an outer function.   The Chain Rule  For , write , so that . Then .   For each composition, state the inner function and the outer function , find and , and then write in terms of .     Let . Split your group into two pairs. Each pair does one part, then compare your results.     Write and find with the product rule.      Find with the chain rule.                 Instead of using the reciprocal rule, first rewrite as a power so that it is a composition.         First rewrite as a composition with a power.    "
+},
+{
+  "id": "ex-chain-combined",
+  "level": "2",
+  "url": "activity-chain-rule.html#ex-chain-combined",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "Section 5: Combining rules.",
+  "body": " Section 5: Combining rules   Many formulas need more than one rule. Decide which operation is performed last when you evaluate the formula. That operation tells you which rule to use first.     Find , and factor your answer.      In Section 3 you analyzed and found .   Differentiate to find , and simplify.  Use the sign of to decide where the graph of is concave up and where it is concave down.     "
+},
+{
+  "id": "activity-related-rates",
+  "level": "1",
+  "url": "activity-related-rates.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Mixing Derivative Rules and Related Rates",
+  "body": " Mixing Derivative Rules and Related Rates   So far we have used the derivative rules on formulas where we know every function. Often we only know that some quantity is a function without knowing its formula. We first practice using the rules on formulas that mix powers and polynomials with unspecified functions. Then we see that the same ideas let us compare how quickly several quantities change at the same moment, when they are all changing with time.    Section 1: Rules with unspecified functions   In this section , , and are differentiable functions that we have no formula for. We differentiate every power and polynomial piece completely, and we leave a derivative of an unspecified function as or .  When an unspecified function has a formula inside it, the chain rule applies. For example, , where means the derivative function evaluated at the input .  For each function below, decide which operation is performed last when you evaluate the formula. That operation tells you which rule to use first.        Find .         Find .         Find . The inner function is and the outer function is a power.      Let again, and suppose that , , and . Find . Which value of do you need, and why?      Section 2: Quantities that change with time   The area of a circle is a function of its radius, . Now imagine a circle that is growing. At each moment in time the circle has some radius and some area , so both are functions of time, and the relationship still holds at every moment: . We usually suppress the and just write .   Differentiating with Respect to Time  If is a quantity that depends on time, then is its rate of change with respect to time. Because is the inner function, the chain rule gives .  An equation relating several quantities is true at every moment, so we may differentiate both sides of it with respect to .      Differentiate both sides of with respect to to find . Compare your result with your answer for in Section 1. Which part of the new formula plays the role of , and which part plays the role of ?      Suppose is measured in centimeters and is measured in seconds. What are the units of ? What are the units of ?      Section 3: A growing puddle   A puddle of water is forming so that it makes a perfect circle. Water is being added so that the area of the puddle is increasing at a rate of . We want to know how fast the radius is increasing at the moment when the puddle has a radius of .   Solving a Related Rates Problem    Name the quantities that change with time, and write down which rates are given and which rate is asked for.  Write an equation relating the quantities that is true at every moment.  Differentiate both sides with respect to .  Only now substitute the values at the moment of interest, and solve for the unknown rate.        Write the given rate and the requested rate using derivative notation, and write down the value of the radius at the moment of interest.      Use your equation from Section 2 to find the rate of change of the radius at the moment when the radius is . Include units.      Suppose a classmate substitutes into  before differentiating. What would they get for ? Explain why this does not match the situation.      Find the rate of change of the radius at the moment when the radius is . Why does it make sense that this is smaller than your previous answer, even though the area is growing at the same rate?      Section 4: A per capita quantity   A town tracks its total food consumption and its population. Let be the total food consumed by the town in a year, measured in kilograms, and let be the number of people living in the town, where is measured in years. The per capita consumption is the amount of food consumed per person per year, . Here , , and are all functions of time. In this town, both the total food consumed and the population are increasing.     Differentiate both sides of with respect to . Use and in your answer.      At a certain moment the town has the following values.   people, and the population is increasing at people per year.  kg per year, and the total is increasing at kg per year each year.      Find the per capita consumption at this moment.      Find at this moment, with units. Is the per capita consumption increasing or decreasing?       Both the total food and the population are increasing, but the amount per person is decreasing. Find what fraction of its current value each of and is gaining per year, and use those two fractions to explain why.      A classmate claims that . Compute this quantity with the values above. How can you tell from the sign of the result that the claim cannot be right?     "
+},
+{
+  "id": "ex-related-mixed-rules",
+  "level": "2",
+  "url": "activity-related-rates.html#ex-related-mixed-rules",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Section 1: Rules with unspecified functions.",
+  "body": " Section 1: Rules with unspecified functions   In this section , , and are differentiable functions that we have no formula for. We differentiate every power and polynomial piece completely, and we leave a derivative of an unspecified function as or .  When an unspecified function has a formula inside it, the chain rule applies. For example, , where means the derivative function evaluated at the input .  For each function below, decide which operation is performed last when you evaluate the formula. That operation tells you which rule to use first.        Find .         Find .         Find . The inner function is and the outer function is a power.      Let again, and suppose that , , and . Find . Which value of do you need, and why?    "
+},
+{
+  "id": "ex-related-time-functions",
+  "level": "2",
+  "url": "activity-related-rates.html#ex-related-time-functions",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "Section 2: Quantities that change with time.",
+  "body": " Section 2: Quantities that change with time   The area of a circle is a function of its radius, . Now imagine a circle that is growing. At each moment in time the circle has some radius and some area , so both are functions of time, and the relationship still holds at every moment: . We usually suppress the and just write .   Differentiating with Respect to Time  If is a quantity that depends on time, then is its rate of change with respect to time. Because is the inner function, the chain rule gives .  An equation relating several quantities is true at every moment, so we may differentiate both sides of it with respect to .      Differentiate both sides of with respect to to find . Compare your result with your answer for in Section 1. Which part of the new formula plays the role of , and which part plays the role of ?      Suppose is measured in centimeters and is measured in seconds. What are the units of ? What are the units of ?    "
+},
+{
+  "id": "ex-related-puddle",
+  "level": "2",
+  "url": "activity-related-rates.html#ex-related-puddle",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "Section 3: A growing puddle.",
+  "body": " Section 3: A growing puddle   A puddle of water is forming so that it makes a perfect circle. Water is being added so that the area of the puddle is increasing at a rate of . We want to know how fast the radius is increasing at the moment when the puddle has a radius of .   Solving a Related Rates Problem    Name the quantities that change with time, and write down which rates are given and which rate is asked for.  Write an equation relating the quantities that is true at every moment.  Differentiate both sides with respect to .  Only now substitute the values at the moment of interest, and solve for the unknown rate.        Write the given rate and the requested rate using derivative notation, and write down the value of the radius at the moment of interest.      Use your equation from Section 2 to find the rate of change of the radius at the moment when the radius is . Include units.      Suppose a classmate substitutes into  before differentiating. What would they get for ? Explain why this does not match the situation.      Find the rate of change of the radius at the moment when the radius is . Why does it make sense that this is smaller than your previous answer, even though the area is growing at the same rate?    "
+},
+{
+  "id": "ex-related-per-capita",
+  "level": "2",
+  "url": "activity-related-rates.html#ex-related-per-capita",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "Section 4: A per capita quantity.",
+  "body": " Section 4: A per capita quantity   A town tracks its total food consumption and its population. Let be the total food consumed by the town in a year, measured in kilograms, and let be the number of people living in the town, where is measured in years. The per capita consumption is the amount of food consumed per person per year, . Here , , and are all functions of time. In this town, both the total food consumed and the population are increasing.     Differentiate both sides of with respect to . Use and in your answer.      At a certain moment the town has the following values.   people, and the population is increasing at people per year.  kg per year, and the total is increasing at kg per year each year.      Find the per capita consumption at this moment.      Find at this moment, with units. Is the per capita consumption increasing or decreasing?       Both the total food and the population are increasing, but the amount per person is decreasing. Find what fraction of its current value each of and is gaining per year, and use those two fractions to explain why.      A classmate claims that . Compute this quantity with the values above. How can you tell from the sign of the result that the claim cannot be right?    "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
