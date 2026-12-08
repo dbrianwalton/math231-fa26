@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Answer key for the checkpoint examples.
+     D1 (first): f(2) = 2, both one-sided limits of f are 2, so continuous.
+       f' = 2x-1 (x lt 2) and 3 (x gt 2). Both limits are 3, so f'(2) = 3.
+     D1 (second): f(1) = 2, both one-sided limits of f are 2, so continuous.
+       f' = 2x+1 (x lt 1) and 2 (x gt 1). Limits are 3 and 2, so f'(1)
+       does not exist (corner).
+     D2 (polynomial): quotient = 2x + h - 3, f'(x) = 2x - 3.
+     D2 (rational): quotient = 3 / ((2x+2h+1)(2x+1)), f'(x) = 3/(2x+1)^2.
+     D4: 2x(3x+4)^8 + 24x^2(3x+4)^7 - (6x^3+3x^2)/(3x+1)^2.
+       The first two terms factor as 2x(15x+4)(3x+4)^7.
+     D5: h' = f(x)^3 + 3x f(x)^2 f'(x), h'(2) = 27 + 54 = 81.
+       f(4), f(8), f'(4), and f'(8) are not needed. -->
+<section xml:id="notes-week-14-15">
+  <title>Week 14 and Week 15</title>
+
+  <introduction>
+    <p>
+      During these weeks, we defined the derivative as a limit and used that definition to compute derivatives and to decide when a derivative exists.
+      We then developed rules for differentiating sums, products, quotients, powers, and compositions.
+      Finally, we applied those rules to formulas involving unspecified functions and to related rates.
+    </p>
+  </introduction>
+
+  <subsection>
+    <title>D1 Differentiability at a Point</title>
+
+    <assemblage xml:id="assemblage-D1">
+      <title>D1</title>
+      <p>
+        I can characterize differentiability at various points based on a graph and a piecewise-defined function.
+      </p>
+    </assemblage>
+
+    <p>
+      Note: the assessment will focus on piecewise-defined formulas.
+    </p>
+
+    <p>
+      What do I need to understand?
+      <ul>
+        <li>
+          <p>
+            To be <term>differentiable</term> at <m>x=a</m> means that <m>f'(a)</m> exists, meaning that the limit defining <m>f'(a)</m> exists.
+          </p>
+        </li>
+        <li>
+          <p>
+            A function must be continuous at a point before it can be differentiable there.
+            <ul>
+              <li><p>Evaluate the left and right limits of <m>f(x)</m> at the point <m>x=a</m> in question.</p></li>
+              <li><p>Evaluate the function value <m>f(a)</m> and determine whether it matches the limits.</p></li>
+              <li><p>If the function is not continuous at <m>x=a</m>, then it is not differentiable there.</p></li>
+            </ul>
+          </p>
+        </li>
+        <li>
+          <p>
+            When a function <em>is</em> continuous at <m>x=a</m> and we know <m>f'(x)</m> for <m>x \lt a</m> and for <m>x \gt a</m>, we also need to check whether the limits of <m>f'(x)</m> from the two sides agree.
+            <ul>
+              <li>
+                <p>
+                  If <m>\displaystyle \lim_{x \to a^-} f'(x) = \lim_{x \to a^+} f'(x)</m>, then <m>f'(a)</m> equals that common value.
+                </p>
+              </li>
+              <li>
+                <p>
+                  If the one-sided limits do not agree, then <m>f'(a)</m> is undefined.
+                  This corresponds to the graph having a <term>corner</term> at <m>x=a</m> rather than a single tangent line.
+                </p>
+              </li>
+            </ul>
+          </p>
+        </li>
+      </ul>
+    </p>
+
+    <exercise label="D1-checkpoint-equal-slopes">
+      <title>D1</title>
+      <statement>
+        <p>
+          Determine whether <m>f'(2)</m> exists, and if so, state its value.
+          <md>
+            <mrow>f(x) = \begin{cases} x^2-x, \amp x \le 2, \\ 3x-4, \amp x \gt 2 \end{cases}</mrow>
+          </md>
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          First, evaluate the function at <m>x=2</m>.
+          Since <m>x=2</m> satisfies <m>x \le 2</m>, we use the formula <m>x^2-x</m>:
+          <md>
+            <mrow>f(2) \amp = (2)^2 - (2) = 2</mrow>
+          </md>.
+        </p>
+        <p>
+          Next, find the one-sided limits of <m>f(x)</m>.
+          To the left of <m>2</m> the formula is <m>x^2-x</m>, and to the right it is <m>3x-4</m>.
+          <md>
+            <mrow>\lim_{x \to 2^-} f(x) \amp = \lim_{x \to 2^-} (x^2-x) = (2)^2 - 2 = 2</mrow>
+            <mrow>\lim_{x \to 2^+} f(x) \amp = \lim_{x \to 2^+} (3x-4) = 3(2) - 4 = 2</mrow>
+          </md>
+          Both limits equal <m>f(2)=2</m>, so <m>f(x)</m> is continuous at <m>x=2</m>.
+        </p>
+        <p>
+          Now that we know <m>f(x)</m> is continuous, we differentiate each formula on its own side:
+          <md>
+            <mrow>f'(x) = \begin{cases} 2x-1, \amp x \lt 2, \\ 3, \amp x \gt 2 \end{cases}</mrow>
+          </md>.
+        </p>
+        <p>
+          Then find the one-sided limits of <m>f'(x)</m>.
+          <md>
+            <mrow>\lim_{x \to 2^-} f'(x) \amp = \lim_{x \to 2^-} (2x-1) = 2(2) - 1 = 3</mrow>
+            <mrow>\lim_{x \to 2^+} f'(x) \amp = \lim_{x \to 2^+} 3 = 3</mrow>
+          </md>
+        </p>
+        <p>
+          <em>Conclusion:</em> the function is continuous at <m>x=2</m> and the one-sided limits of <m>f'(x)</m> agree, so <m>f'(2)</m> exists and <m>f'(2)=3</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise label="D1-checkpoint-corner">
+      <title>D1</title>
+      <statement>
+        <p>
+          Determine whether <m>f'(1)</m> exists, and if so, state its value.
+          <md>
+            <mrow>f(x) = \begin{cases} x^2+x, \amp x \lt 1, \\ 2x, \amp x \ge 1 \end{cases}</mrow>
+          </md>
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          First, evaluate the function at <m>x=1</m>.
+          Since <m>x=1</m> satisfies <m>x \ge 1</m>, we use the formula <m>2x</m>:
+          <md>
+            <mrow>f(1) \amp = 2(1) = 2</mrow>
+          </md>.
+        </p>
+        <p>
+          Next, find the one-sided limits of <m>f(x)</m>.
+          To the left of <m>1</m> the formula is <m>x^2+x</m>, and to the right it is <m>2x</m>.
+          <md>
+            <mrow>\lim_{x \to 1^-} f(x) \amp = \lim_{x \to 1^-} (x^2+x) = (1)^2 + 1 = 2</mrow>
+            <mrow>\lim_{x \to 1^+} f(x) \amp = \lim_{x \to 1^+} 2x = 2(1) = 2</mrow>
+          </md>
+          Both limits equal <m>f(1)=2</m>, so <m>f(x)</m> is continuous at <m>x=1</m>.
+        </p>
+        <p>
+          Now that we know <m>f(x)</m> is continuous, we differentiate each formula on its own side:
+          <md>
+            <mrow>f'(x) = \begin{cases} 2x+1, \amp x \lt 1, \\ 2, \amp x \gt 1 \end{cases}</mrow>
+          </md>.
+        </p>
+        <p>
+          Then find the one-sided limits of <m>f'(x)</m>.
+          <md>
+            <mrow>\lim_{x \to 1^-} f'(x) \amp = \lim_{x \to 1^-} (2x+1) = 2(1) + 1 = 3</mrow>
+            <mrow>\lim_{x \to 1^+} f'(x) \amp = \lim_{x \to 1^+} 2 = 2</mrow>
+          </md>
+        </p>
+        <p>
+          <em>Conclusion:</em> the function is continuous at <m>x=1</m>, but the one-sided limits of <m>f'(x)</m> do not agree since <m>3 \ne 2</m>.
+          Therefore <m>f'(1)</m> does not exist.
+          The graph has a corner at <m>x=1</m>.
+        </p>
+      </solution>
+    </exercise>
+  </subsection>
+
+  <subsection>
+    <title>D2 The Definition of the Derivative</title>
+
+    <assemblage xml:id="assemblage-D2">
+      <title>D2</title>
+      <p>
+        I can apply the definition of the derivative to polynomial and algebraic functions (involving root or quotient).
+      </p>
+    </assemblage>
+
+    <p>
+      Note: the assessment will only include polynomials or quotients.
+    </p>
+
+    <p>
+      What do I need to understand?
+      <ul>
+        <li>
+          <p>
+            You must memorize and be able to use the definition of the derivative,
+            <md>
+              <mrow>f'(x) = \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}</mrow>
+            </md>.
+          </p>
+        </li>
+        <li>
+          <p>
+            To use the definition:
+            <ol>
+              <li><p>Identify <m>f(x)</m>.</p></li>
+              <li><p>Substitute <m>x+h</m> for every <m>x</m> to find <m>f(x+h)</m>, and then expand.</p></li>
+              <li>
+                <p>
+                  Use the formulas for <m>f(x+h)</m> and <m>f(x)</m> to simplify
+                  <m>\displaystyle \frac{\Delta f}{\Delta x} = \frac{f(x+h)-f(x)}{h}</m>.
+                </p>
+              </li>
+              <li><p>Factor <m>h</m> out of the numerator and cancel it with the <m>h</m> in the denominator.</p></li>
+              <li><p>Take the limit as <m>h \to 0</m>.</p></li>
+              <li><p>Compare the result with the <m>f'(x)</m> that you find using the derivative rules.</p></li>
+            </ol>
+          </p>
+        </li>
+      </ul>
+    </p>
+
+    <exercise label="D2-checkpoint-polynomial">
+      <title>D2</title>
+      <statement>
+        <p>
+          For <m>f(x) = x^2-3x</m>, use the definition of the derivative to compute <m>f'(x)</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Substitute <m>x+h</m> for every <m>x</m> and expand.
+          <md>
+            <mrow>f(x+h) \amp = (x+h)^2 - 3(x+h)</mrow>
+            <mrow>\amp = x^2 + 2xh + h^2 - 3x - 3h</mrow>
+          </md>
+        </p>
+        <p>
+          When we subtract <m>f(x+h)-f(x)</m>, the <em>entire formula</em> for <m>f(x)</m> is being subtracted.
+          We must put it in parentheses so that the negative sign is distributed to every term.
+          <md>
+            <mrow>\frac{f(x+h)-f(x)}{h} \amp = \frac{(x^2 + 2xh + h^2 - 3x - 3h) - (x^2 - 3x)}{h}</mrow>
+            <mrow>\amp = \frac{x^2 + 2xh + h^2 - 3x - 3h - x^2 + 3x}{h}</mrow>
+            <mrow>\amp = \frac{2xh + h^2 - 3h}{h}</mrow>
+            <mrow>\amp = \frac{h(2x + h - 3)}{h}</mrow>
+            <mrow>\amp = 2x + h - 3, \quad h \ne 0</mrow>
+          </md>
+          Without the parentheses, the last term would wrongly be <m>-3x</m> instead of <m>+3x</m>, and the terms would not cancel.
+        </p>
+        <p>
+          Now take the limit.
+          <md>
+            <mrow>f'(x) \amp = \lim_{h \to 0} (2x + h - 3) = 2x - 3</mrow>
+          </md>
+          This agrees with the derivative rules, which give <m>\dfrac{d}{dx}\left[x^2-3x\right] = 2x-3</m>.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise label="D2-checkpoint-rational">
+      <title>D2</title>
+      <statement>
+        <p>
+          For <m>\displaystyle f(x) = \frac{3x}{2x+1}</m>, use the definition of the derivative to compute <m>f'(x)</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          Substitute <m>x+h</m> for every <m>x</m> and expand.
+          <md>
+            <mrow>f(x+h) \amp = \frac{3(x+h)}{2(x+h)+1} = \frac{3x+3h}{2x+2h+1}</mrow>
+          </md>
+        </p>
+        <p>
+          To combine the two fractions in <m>f(x+h)-f(x)</m>, we need a <em>common denominator</em>.
+          The two denominators, <m>2x+2h+1</m> and <m>2x+1</m>, look similar but they are not the same.
+          We <em>multiply</em> the top and bottom of each fraction by the other fraction's denominator.
+          <md>
+            <mrow>f(x+h)-f(x) \amp = \frac{3x+3h}{2x+2h+1} - \frac{3x}{2x+1}</mrow>
+            <mrow>\amp = \frac{(3x+3h)(2x+1)}{(2x+2h+1)(2x+1)} - \frac{3x(2x+2h+1)}{(2x+1)(2x+2h+1)}</mrow>
+            <mrow>\amp = \frac{(3x+3h)(2x+1) - 3x(2x+2h+1)}{(2x+2h+1)(2x+1)}</mrow>
+          </md>
+        </p>
+        <p>
+          Next, distribute the terms in the numerator and subtract.
+          Keep the second product in parentheses until the negative sign has been distributed.
+          <md>
+            <mrow>f(x+h)-f(x) \amp = \frac{(6x^2 + 3x + 6xh + 3h) - (6x^2 + 6xh + 3x)}{(2x+2h+1)(2x+1)}</mrow>
+            <mrow>\amp = \frac{6x^2 + 3x + 6xh + 3h - 6x^2 - 6xh - 3x}{(2x+2h+1)(2x+1)}</mrow>
+            <mrow>\amp = \frac{3h}{(2x+2h+1)(2x+1)}</mrow>
+          </md>
+        </p>
+        <p>
+          Dividing by <m>h</m> cancels the factor of <m>h</m> in the numerator.
+          <md>
+            <mrow>\frac{f(x+h)-f(x)}{h} \amp = \frac{3}{(2x+2h+1)(2x+1)}, \quad h \ne 0</mrow>
+          </md>
+        </p>
+        <p>
+          Now take the limit.
+          <md>
+            <mrow>f'(x) \amp = \lim_{h \to 0} \frac{3}{(2x+2h+1)(2x+1)} = \frac{3}{(2x+1)^2}</mrow>
+          </md>
+          This agrees with the quotient rule:
+          <md>
+            <mrow>\frac{d}{dx}\left[\frac{3x}{2x+1}\right] \amp = \frac{3(2x+1) - 3x(2)}{(2x+1)^2} = \frac{3}{(2x+1)^2}</mrow>
+          </md>.
+        </p>
+      </solution>
+    </exercise>
+  </subsection>
+
+  <subsection>
+    <title>D4 Applying Derivative Rules</title>
+
+    <assemblage xml:id="assemblage-D4">
+      <title>D4</title>
+      <p>
+        I can apply derivative rules to find the derivative of polynomial and rational functions, and of a composition involving powers.
+      </p>
+    </assemblage>
+
+    <p>
+      What do I need to understand?
+      <ul>
+        <li>
+          <p>
+            The rules of differentiation from <xref ref="handout-derivative-rules" text="title"/>:
+            <ul>
+              <li><p><term>Sum Rule:</term> <m>\displaystyle \frac{d}{dx}\left[f(x)+g(x)\right] = f'(x)+g'(x)</m></p></li>
+              <li><p><term>Constant Multiple Rule:</term> <m>\displaystyle \frac{d}{dx}\left[k\,f(x)\right] = k\,f'(x)</m> for any constant <m>k</m></p></li>
+              <li><p><term>Product Rule:</term> <m>\displaystyle \frac{d}{dx}\left[f(x)\,g(x)\right] = f'(x)\,g(x) + f(x)\,g'(x)</m></p></li>
+              <li><p><term>Reciprocal Rule:</term> <m>\displaystyle \frac{d}{dx}\left[\frac{1}{g(x)}\right] = -\frac{g'(x)}{g(x)^2}</m></p></li>
+              <li><p><term>Quotient Rule:</term> <m>\displaystyle \frac{d}{dx}\left[\frac{f(x)}{g(x)}\right] = \frac{f'(x)\,g(x) - f(x)\,g'(x)}{g(x)^2}</m></p></li>
+              <li><p><term>Chain Rule:</term> <m>\displaystyle \frac{d}{dx}\left[f(g(x))\right] = f'(g(x))\cdot g'(x)</m></p></li>
+            </ul>
+          </p>
+        </li>
+        <li>
+          <p>
+            We also use the <term>power rule</term>, <m>\displaystyle \frac{d}{dx}\left[x^n\right] = n x^{n-1}</m>.
+            A square root is actually a power of <m>\frac{1}{2}</m>, and a cube root is a power of <m>\frac{1}{3}</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            To determine which rule to use, look at the formula and deconstruct it as a combination of two functions (outcome F3).
+            The last operation tells us which combination we have, and that tells us which rule we need.
+          </p>
+        </li>
+      </ul>
+    </p>
+
+    <exercise label="D4-checkpoint">
+      <title>D4</title>
+      <statement>
+        <p>
+          Compute <m>\displaystyle \frac{d}{dx}\left[x^2(3x+4)^8 - \frac{x^3}{3x+1}\right]</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The last operation is a subtraction, so we differentiate each term separately.
+        </p>
+        <p>
+          The first term, <m>x^2(3x+4)^8</m>, is a product.
+          Its second factor, <m>(3x+4)^8</m>, is a composition, so it needs the chain rule:
+          <md>
+            <mrow>\frac{d}{dx}\left[(3x+4)^8\right] \amp = 8(3x+4)^7 \cdot 3 = 24(3x+4)^7</mrow>
+          </md>.
+          The product rule then gives
+          <md>
+            <mrow>\frac{d}{dx}\left[x^2(3x+4)^8\right] \amp = 2x(3x+4)^8 + x^2 \cdot 24(3x+4)^7</mrow>
+          </md>.
+        </p>
+        <p>
+          The second term is a quotient, so we use the quotient rule:
+          <md>
+            <mrow>\frac{d}{dx}\left[\frac{x^3}{3x+1}\right] \amp = \frac{3x^2(3x+1) - x^3(3)}{(3x+1)^2}</mrow>
+            <mrow>\amp = \frac{6x^3+3x^2}{(3x+1)^2}</mrow>
+          </md>.
+        </p>
+        <p>
+          Subtracting the second derivative from the first,
+          <md>
+            <mrow>\frac{d}{dx}\left[x^2(3x+4)^8 - \frac{x^3}{3x+1}\right] \amp = 2x(3x+4)^8 + 24x^2(3x+4)^7 - \frac{6x^3+3x^2}{(3x+1)^2}</mrow>
+          </md>.
+        </p>
+      </solution>
+    </exercise>
+  </subsection>
+
+  <subsection>
+    <title>D5 Derivative Rules with Abstract Functions</title>
+
+    <assemblage xml:id="assemblage-D5">
+      <title>D5</title>
+      <p>
+        I can apply derivative rules in an abstract setting to calculate a general derivative and its value at a point.
+      </p>
+    </assemblage>
+
+    <p>
+      What do I need to understand?
+      <ul>
+        <li>
+          <p>
+            Use exactly the same rules as before.
+            This time, whenever some other function appears, such as <m>f(x)</m> or <m>g(x)</m>, we represent its derivative using prime notation.
+          </p>
+        </li>
+        <li>
+          <p>
+            For example, <m>\dfrac{d}{dx}\left[f(x^2)\right]</m> requires the chain rule with outer function <m>f</m> and inner formula <m>u=x^2</m>, so
+            <md>
+              <mrow>\frac{d}{dx}\left[f(x^2)\right] = f'(x^2) \cdot \frac{d}{dx}\left[x^2\right] = 2x\,f'(x^2)</mrow>
+            </md>.
+          </p>
+        </li>
+        <li>
+          <p>
+            When evaluating the formula at a point, substitute the value for <m>x</m> everywhere it appears, exactly as it appears, before evaluating any functions.
+          </p>
+        </li>
+        <li>
+          <p>
+            For example, if <m>h(x)=f(x^2)</m> and we need <m>h'(2)</m>, we evaluate <m>2x\,f'(x^2)</m> using <m>x=2</m> to get
+            <m>h'(2) = 2 \cdot 2 \cdot f'(2^2) = 4f'(4)</m>.
+          </p>
+        </li>
+      </ul>
+    </p>
+
+    <exercise label="D5-checkpoint">
+      <title>D5</title>
+      <statement>
+        <p>
+          Suppose <m>f(x)</m> is a function with the following values of <m>f(x)</m> and of its derivative <m>f'(x)</m>.
+        </p>
+        <tabular halign="center" bottom="minor">
+          <row header="yes" bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>2</m></cell>
+            <cell><m>4</m></cell>
+            <cell><m>8</m></cell>
+          </row>
+          <row>
+            <cell><m>f(x)</m></cell>
+            <cell><m>3</m></cell>
+            <cell><m>5</m></cell>
+            <cell><m>7</m></cell>
+          </row>
+          <row>
+            <cell><m>f'(x)</m></cell>
+            <cell><m>1</m></cell>
+            <cell><m>4</m></cell>
+            <cell><m>5</m></cell>
+          </row>
+        </tabular>
+        <p>
+          Define <m>h(x) = x\,\big(f(x)\big)^3</m>.
+          Find <m>h'(x)</m> and use it to determine <m>h'(2)</m>.
+        </p>
+      </statement>
+
+      <solution>
+        <p>
+          The last operation is a product of <m>x</m> and <m>\big(f(x)\big)^3</m>.
+          The second factor is a composition with the power as the outer function and <m>u=f(x)</m> inside, so
+          <md>
+            <mrow>\frac{d}{dx}\left[\big(f(x)\big)^3\right] \amp = 3\big(f(x)\big)^2 f'(x)</mrow>
+          </md>.
+          By the product rule,
+          <md>
+            <mrow>h'(x) \amp = 1 \cdot \big(f(x)\big)^3 + x \cdot 3\big(f(x)\big)^2 f'(x)</mrow>
+            <mrow>\amp = \big(f(x)\big)^3 + 3x\big(f(x)\big)^2 f'(x)</mrow>
+          </md>.
+        </p>
+        <p>
+          Now substitute <m>x=2</m> everywhere <m>x</m> appears, and then use <m>f(2)=3</m> and <m>f'(2)=1</m>.
+          <md>
+            <mrow>h'(2) \amp = \big(f(2)\big)^3 + 3(2)\big(f(2)\big)^2 f'(2)</mrow>
+            <mrow>\amp = (3)^3 + 6(3)^2(1)</mrow>
+            <mrow>\amp = 27 + 54</mrow>
+            <mrow>\amp = 81</mrow>
+          </md>
+        </p>
+      </solution>
+    </exercise>
+  </subsection>
+</section>
