@@ -198,6 +198,15 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="notes-week-12-13.html#notes-week-12-13-5" class="internal"><span class="title">A4 Global Extreme Values on an Interval</span></a></div></li>
 </ul>
 </li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="notes-week-14-15.html" class="internal"><span class="title">Week 14 and Week 15</span></a></div>
+<ul id="ptx-toc-group-notes-week-14-15" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="notes-week-14-15.html#notes-week-14-15-3" class="internal"><span class="title">D1 Differentiability at a Point</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="notes-week-14-15.html#notes-week-14-15-4" class="internal"><span class="title">D2 The Definition of the Derivative</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="notes-week-14-15.html#notes-week-14-15-5" class="internal"><span class="title">D4 Applying Derivative Rules</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="notes-week-14-15.html#notes-week-14-15-6" class="internal"><span class="title">D5 Derivative Rules with Abstract Functions</span></a></div></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toc-item toc-chapter contains-active">
@@ -302,7 +311,7 @@ eBookConfig.enable_chatcodes =  false;
 </div></section>
 <section class="paragraphs" id="handout-limit-proofs-3"><h2 class="heading"><span class="title">What a Proof of a Limit Must Show.</span></h2>
 <article class="definition definition-like" id="def-handout-limit"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">34</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">40</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit.</span>
 </h3>
 <div class="para logical" id="def-handout-limit-2-1">
 <div class="para">
@@ -314,21 +323,21 @@ eBookConfig.enable_chatcodes =  false;
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-handout-limit-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 34: Limit"><a tabindex="-1" href="#def-handout-limit" title="Copy heading and permalink for Definition 34: Limit" aria-label="Copy heading and permalink for Definition 34: Limit">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 40: Limit"><a tabindex="-1" href="#def-handout-limit" title="Copy heading and permalink for Definition 40: Limit" aria-label="Copy heading and permalink for Definition 40: Limit">🔗</a></div>
 </article>
 <div class="para" id="handout-limit-proofs-3-3">To prove a limit statement, we start by assuming we are given <span class="process-math">\(\epsilon \gt 0\)</span> as an arbitrary value. We need to state a specific way to find or guarantee we could find <span class="process-math">\(\delta \gt 0\text{,}\)</span> which may depend on <span class="process-math">\(\epsilon\text{,}\)</span> and show using this value of <span class="process-math">\(\delta\text{,}\)</span> every value of <span class="process-math">\(x\)</span> satisfying <span class="process-math">\(0 \lt |x-a| \lt \delta\)</span> must guarantee <span class="process-math">\(|f(x)-L| \lt \epsilon\)</span> is true.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="remark remark-like" id="handout-limit-proofs-3-4"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">35</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Strategy.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">41</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Strategy.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-3-4-2">A proof states the value or method to find <span class="process-math">\(\delta\)</span> as soon as we state we are given the value of <span class="process-math">\(\epsilon\text{.}\)</span> In practice, we have to work backward on scratch paper. We start from the desired output inequality <span class="process-math">\(|f(x)-L| \lt \epsilon\)</span> and rewrite it so that the expression <span class="process-math">\(|x-a|\)</span> appears, usually by factoring. The value <span class="process-math">\(|x-a|\)</span> is usually multiplied by some value or formula which we need to bound so that we get some multiple of <span class="process-math">\(\delta\text{.}\)</span> We choose our value of <span class="process-math">\(\delta\)</span> so that when multiplying by this bound we stay smaller than <span class="process-math">\(\epsilon\text{.}\)</span> Then we return to the actual proof and proceed forward, beginning with <span class="process-math">\(\epsilon\text{,}\)</span> stating <span class="process-math">\(\delta\text{,}\)</span> assuming <span class="process-math">\(0 \lt |x-a| \lt \delta\)</span> and ending with <span class="process-math">\(|f(x)-L| \lt \epsilon\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-3-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 35: Strategy"><a tabindex="-1" href="#handout-limit-proofs-3-4" title="Copy heading and permalink for Remark 35: Strategy" aria-label="Copy heading and permalink for Remark 35: Strategy">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 41: Strategy"><a tabindex="-1" href="#handout-limit-proofs-3-4" title="Copy heading and permalink for Remark 41: Strategy" aria-label="Copy heading and permalink for Remark 41: Strategy">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: What a Proof of a Limit Must Show"><a tabindex="-1" href="#handout-limit-proofs-3" title="Copy heading and permalink for Paragraphs: What a Proof of a Limit Must Show" aria-label="Copy heading and permalink for Paragraphs: What a Proof of a Limit Must Show">🔗</a></div>
 </section>
 <section class="paragraphs" id="handout-limit-proofs-4"><h2 class="heading"><span class="title">Worked Examples.</span></h2>
 <article class="example example-like" id="ex-handout-limit-linear"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">36</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Linear Function.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">42</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Linear Function.</span>
 </h3>
 <div class="para" id="ex-handout-limit-linear-2-1">Prove <span class="process-math">\(\displaystyle \lim_{x \to 2} (2x+3) = 7\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-handout-limit-linear-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -352,14 +361,14 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para">Since <span class="process-math">\(\epsilon\)</span> was arbitrary, the limit statement is true.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-handout-limit-linear-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Proof 36.1.1"><a tabindex="-1" href="#ex-handout-limit-linear-3-2" title="Copy heading and permalink for Proof 36.1.1" aria-label="Copy heading and permalink for Proof 36.1.1">🔗</a></div>
-</article></details><div class="autopermalink" aria-hidden="true" data-description="Solution 36.1"><a tabindex="-1" href="#ex-handout-limit-linear-3" title="Copy heading and permalink for Solution 36.1" aria-label="Copy heading and permalink for Solution 36.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 42.1.1"><a tabindex="-1" href="#ex-handout-limit-linear-3-2" title="Copy heading and permalink for Proof 42.1.1" aria-label="Copy heading and permalink for Proof 42.1.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Solution 42.1"><a tabindex="-1" href="#ex-handout-limit-linear-3" title="Copy heading and permalink for Solution 42.1" aria-label="Copy heading and permalink for Solution 42.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 36: A Linear Function"><a tabindex="-1" href="#ex-handout-limit-linear" title="Copy heading and permalink for Example 36: A Linear Function" aria-label="Copy heading and permalink for Example 36: A Linear Function">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 42: A Linear Function"><a tabindex="-1" href="#ex-handout-limit-linear" title="Copy heading and permalink for Example 42: A Linear Function" aria-label="Copy heading and permalink for Example 42: A Linear Function">🔗</a></div>
 </article>
 <article class="example example-like" id="ex-handout-limit-quadratic"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">37</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Quadratic Function.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">43</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Quadratic Function.</span>
 </h3>
 <div class="para" id="ex-handout-limit-quadratic-2-1">Prove <span class="process-math">\(\displaystyle \lim_{x \to 2} x^2 = 4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-handout-limit-quadratic-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -382,11 +391,11 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para">Since <span class="process-math">\(\epsilon\)</span> was arbitrary, the limit statement is true.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-handout-limit-quadratic-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Proof 37.1.1"><a tabindex="-1" href="#ex-handout-limit-quadratic-3-2" title="Copy heading and permalink for Proof 37.1.1" aria-label="Copy heading and permalink for Proof 37.1.1">🔗</a></div>
-</article></details><div class="autopermalink" aria-hidden="true" data-description="Solution 37.1"><a tabindex="-1" href="#ex-handout-limit-quadratic-3" title="Copy heading and permalink for Solution 37.1" aria-label="Copy heading and permalink for Solution 37.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 43.1.1"><a tabindex="-1" href="#ex-handout-limit-quadratic-3-2" title="Copy heading and permalink for Proof 43.1.1" aria-label="Copy heading and permalink for Proof 43.1.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Solution 43.1"><a tabindex="-1" href="#ex-handout-limit-quadratic-3" title="Copy heading and permalink for Solution 43.1" aria-label="Copy heading and permalink for Solution 43.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 37: A Quadratic Function"><a tabindex="-1" href="#ex-handout-limit-quadratic" title="Copy heading and permalink for Example 37: A Quadratic Function" aria-label="Copy heading and permalink for Example 37: A Quadratic Function">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 43: A Quadratic Function"><a tabindex="-1" href="#ex-handout-limit-quadratic" title="Copy heading and permalink for Example 43: A Quadratic Function" aria-label="Copy heading and permalink for Example 43: A Quadratic Function">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Worked Examples"><a tabindex="-1" href="#handout-limit-proofs-4" title="Copy heading and permalink for Paragraphs: Worked Examples" aria-label="Copy heading and permalink for Paragraphs: Worked Examples">🔗</a></div>
 </section>
 <section class="paragraphs" id="handout-limit-proofs-5"><h2 class="heading"><span class="title">From Proofs to Rules.</span></h2>
@@ -398,38 +407,38 @@ eBookConfig.enable_chatcodes =  false;
 </section>
 <section class="paragraphs" id="handout-limit-proofs-6"><h2 class="heading"><span class="title">Limits of Elementary Functions.</span></h2>
 <article class="theorem theorem-like" id="thm-limit-constant"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">38</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Constant.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">44</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Constant.</span>
 </h3>
 <div class="para" id="thm-limit-constant-2-1">For any constant <span class="process-math">\(c\text{,}\)</span> <span class="process-math">\(\displaystyle \lim_{x \to a} c = c\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-constant-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 38: Limit of a Constant"><a tabindex="-1" href="#thm-limit-constant" title="Copy heading and permalink for Theorem 38: Limit of a Constant" aria-label="Copy heading and permalink for Theorem 38: Limit of a Constant">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 44: Limit of a Constant"><a tabindex="-1" href="#thm-limit-constant" title="Copy heading and permalink for Theorem 44: Limit of a Constant" aria-label="Copy heading and permalink for Theorem 44: Limit of a Constant">🔗</a></div>
 </article>
 <details id="thm-limit-constant-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <article class="hiddenproof knowl__content">
 <div class="para" id="thm-limit-constant-3-1">Let <span class="process-math">\(\epsilon \gt 0\text{.}\)</span> Any positive <span class="process-math">\(\delta\)</span> works, so choose <span class="process-math">\(\delta = 1\text{.}\)</span> If <span class="process-math">\(0 \lt |x-a| \lt \delta\text{,}\)</span> then <span class="process-math">\(|c-c| = 0 \lt \epsilon\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-constant-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Proof 38.1"><a tabindex="-1" href="#thm-limit-constant-3" title="Copy heading and permalink for Proof 38.1" aria-label="Copy heading and permalink for Proof 38.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 44.1"><a tabindex="-1" href="#thm-limit-constant-3" title="Copy heading and permalink for Proof 44.1" aria-label="Copy heading and permalink for Proof 44.1">🔗</a></div>
 </article></details>
 <article class="theorem theorem-like" id="thm-limit-identity"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">39</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of the Identity Function.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">45</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of the Identity Function.</span>
 </h3>
 <div class="para" id="thm-limit-identity-2-1">
 <span class="process-math">\(\displaystyle \lim_{x \to a} x = a\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-identity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 39: Limit of the Identity Function"><a tabindex="-1" href="#thm-limit-identity" title="Copy heading and permalink for Theorem 39: Limit of the Identity Function" aria-label="Copy heading and permalink for Theorem 39: Limit of the Identity Function">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 45: Limit of the Identity Function"><a tabindex="-1" href="#thm-limit-identity" title="Copy heading and permalink for Theorem 45: Limit of the Identity Function" aria-label="Copy heading and permalink for Theorem 45: Limit of the Identity Function">🔗</a></div>
 </article>
 <details id="thm-limit-identity-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <article class="hiddenproof knowl__content">
 <div class="para" id="thm-limit-identity-3-1">Let <span class="process-math">\(\epsilon \gt 0\)</span> and choose <span class="process-math">\(\delta = \epsilon\text{.}\)</span> If <span class="process-math">\(0 \lt |x-a| \lt \delta\text{,}\)</span> then <span class="process-math">\(|x-a| \lt \epsilon\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-identity-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Proof 39.1"><a tabindex="-1" href="#thm-limit-identity-3" title="Copy heading and permalink for Proof 39.1" aria-label="Copy heading and permalink for Proof 39.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 45.1"><a tabindex="-1" href="#thm-limit-identity-3" title="Copy heading and permalink for Proof 45.1" aria-label="Copy heading and permalink for Proof 45.1">🔗</a></div>
 </article></details>
 <article class="theorem theorem-like" id="thm-limit-linear"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">40</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Linear Function.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">46</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Linear Function.</span>
 </h3>
 <div class="para" id="thm-limit-linear-2-1">For constants <span class="process-math">\(m \ne 0\)</span> and <span class="process-math">\(b\text{,}\)</span> <span class="process-math">\(\displaystyle \lim_{x \to a} (mx+b) = ma+b\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-linear-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 40: Limit of a Linear Function"><a tabindex="-1" href="#thm-limit-linear" title="Copy heading and permalink for Theorem 40: Limit of a Linear Function" aria-label="Copy heading and permalink for Theorem 40: Limit of a Linear Function">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 46: Limit of a Linear Function"><a tabindex="-1" href="#thm-limit-linear" title="Copy heading and permalink for Theorem 46: Limit of a Linear Function" aria-label="Copy heading and permalink for Theorem 46: Limit of a Linear Function">🔗</a></div>
 </article>
 <details id="thm-limit-linear-3" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <article class="hiddenproof knowl__content">
@@ -444,35 +453,35 @@ eBookConfig.enable_chatcodes =  false;
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-linear-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Proof 40.1"><a tabindex="-1" href="#thm-limit-linear-3" title="Copy heading and permalink for Proof 40.1" aria-label="Copy heading and permalink for Proof 40.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 46.1"><a tabindex="-1" href="#thm-limit-linear-3" title="Copy heading and permalink for Proof 46.1" aria-label="Copy heading and permalink for Proof 46.1">🔗</a></div>
 </article></details>
 <article class="remark remark-like" id="handout-limit-proofs-6-5"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">41</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Continuity.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">47</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Continuity.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-6-5-2">In each of these results the value of the limit is the same as the value of the function at <span class="process-math">\(x=a\text{.}\)</span> For the constant function <span class="process-math">\(f(x)=c\)</span> the value is <span class="process-math">\(c\text{,}\)</span> for the identity function the value is <span class="process-math">\(a\text{,}\)</span> and for the linear function the value is <span class="process-math">\(ma+b\text{.}\)</span> This means that these elementary functions are <dfn class="terminology">continuous</dfn> at every point <span class="process-math">\(a\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-6-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 41: Continuity"><a tabindex="-1" href="#handout-limit-proofs-6-5" title="Copy heading and permalink for Remark 41: Continuity" aria-label="Copy heading and permalink for Remark 41: Continuity">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 47: Continuity"><a tabindex="-1" href="#handout-limit-proofs-6-5" title="Copy heading and permalink for Remark 47: Continuity" aria-label="Copy heading and permalink for Remark 47: Continuity">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Limits of Elementary Functions"><a tabindex="-1" href="#handout-limit-proofs-6" title="Copy heading and permalink for Paragraphs: Limits of Elementary Functions" aria-label="Copy heading and permalink for Paragraphs: Limits of Elementary Functions">🔗</a></div>
 </section>
 <section class="paragraphs" id="handout-limit-proofs-7"><h2 class="heading"><span class="title">Limits of Combinations.</span></h2>
 <div class="para" id="handout-limit-proofs-7-2">In each rule below, assume the limits of the pieces are known, so each piece has its own <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule. The remark after each rule states how to produce a <span class="process-math">\(\delta\)</span> for the combination from those rules, and the proof shows that it works.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="theorem theorem-like" id="thm-limit-scalar-multiple"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">42</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Scalar Multiple.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">48</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Scalar Multiple.</span>
 </h3>
 <div class="para" id="thm-limit-scalar-multiple-2-1">If <span class="process-math">\(\displaystyle \lim_{x \to a} f(x) = L\)</span> and <span class="process-math">\(k \ne 0\)</span> is a constant, then <span class="process-math">\(\displaystyle \lim_{x \to a} \left[k f(x)\right] = kL\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-scalar-multiple-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 42: Limit of a Scalar Multiple"><a tabindex="-1" href="#thm-limit-scalar-multiple" title="Copy heading and permalink for Theorem 42: Limit of a Scalar Multiple" aria-label="Copy heading and permalink for Theorem 42: Limit of a Scalar Multiple">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 48: Limit of a Scalar Multiple"><a tabindex="-1" href="#thm-limit-scalar-multiple" title="Copy heading and permalink for Theorem 48: Limit of a Scalar Multiple" aria-label="Copy heading and permalink for Theorem 48: Limit of a Scalar Multiple">🔗</a></div>
 </article>
 <article class="remark remark-like" id="handout-limit-proofs-7-4"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">43</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">49</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-7-4-2">Given <span class="process-math">\(\epsilon\text{,}\)</span> use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule for <span class="process-math">\(f(x)\)</span> with the tolerance <span class="process-math">\(\frac{\epsilon}{|k|}\)</span> to get <span class="process-math">\(\delta\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 43: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-4" title="Copy heading and permalink for Remark 43: Finding \delta" aria-label="Copy heading and permalink for Remark 43: Finding \delta">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 49: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-4" title="Copy heading and permalink for Remark 49: Finding \delta" aria-label="Copy heading and permalink for Remark 49: Finding \delta">🔗</a></div>
 </article>
 <details id="handout-limit-proofs-7-5" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-scalar-multiple" class="xref" data-knowl="./knowl/xref/thm-limit-scalar-multiple.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 42: Limit of a Scalar Multiple">Theorem 42</a>)</h3></summary>
+<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-scalar-multiple" class="xref" data-knowl="./knowl/xref/thm-limit-scalar-multiple.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 48: Limit of a Scalar Multiple">Theorem 48</a>)</h3></summary>
 <article class="hiddenproof knowl__content">
 <div class="para logical" id="handout-limit-proofs-7-5-1">
 <div class="para">Let <span class="process-math">\(\epsilon \gt 0\text{.}\)</span> Because <span class="process-math">\(\displaystyle \lim_{x \to a} f(x) = L\text{,}\)</span> choose <span class="process-math">\(\delta\)</span> so that if <span class="process-math">\(0 \lt |x-a| \lt \delta\text{,}\)</span> then <span class="process-math">\(|f(x)-L| \lt \frac{\epsilon}{|k|}\text{.}\)</span> Consequently,</div>
@@ -488,7 +497,7 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Proof 1"><a tabindex="-1" href="#handout-limit-proofs-7-5" title="Copy heading and permalink for Proof 1" aria-label="Copy heading and permalink for Proof 1">🔗</a></div>
 </article></details>
 <article class="example example-like" id="ex-handout-snacks"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">44</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Buying Snacks.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">50</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Buying Snacks.</span>
 </h3>
 <div class="para" id="ex-handout-snacks-2-1">You and a friend are buying snacks. You are supposed to buy <span class="process-math">\(\$3\)</span> of snacks and your friend is supposed to buy <span class="process-math">\(\$3\)</span> of snacks, but prices vary slightly so it is hard to be exact. You agree in advance that you will each stay within <span class="process-math">\(\$0.10\)</span> of your target. How far away can the total combined cost be from <span class="process-math">\(\$6\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-handout-snacks-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -497,17 +506,17 @@ eBookConfig.enable_chatcodes =  false;
 <div class="solution solution-like knowl__content">
 <div class="para" id="ex-handout-snacks-3-1">Each of you are going to be spending a value between $2.90 and $3.10. The cheapest scenario is that you each spend $2.90 for a total cost of $5.80. The most expensive scenario results in a total cost of $6.20. The total error can be as large as $0.20.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-handout-snacks-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 44.1"><a tabindex="-1" href="#ex-handout-snacks-3" title="Copy heading and permalink for Solution 44.1" aria-label="Copy heading and permalink for Solution 44.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 50.1"><a tabindex="-1" href="#ex-handout-snacks-3" title="Copy heading and permalink for Solution 50.1" aria-label="Copy heading and permalink for Solution 50.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 44: Buying Snacks"><a tabindex="-1" href="#ex-handout-snacks" title="Copy heading and permalink for Example 44: Buying Snacks" aria-label="Copy heading and permalink for Example 44: Buying Snacks">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 50: Buying Snacks"><a tabindex="-1" href="#ex-handout-snacks" title="Copy heading and permalink for Example 50: Buying Snacks" aria-label="Copy heading and permalink for Example 50: Buying Snacks">🔗</a></div>
 </article>
 <article class="theorem theorem-like" id="thm-triangle-inequality"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">45</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Triangle Inequality.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">51</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Triangle Inequality.</span>
 </h3>
 <div class="para" id="thm-triangle-inequality-2-1">For any values <span class="process-math">\(A\)</span> and <span class="process-math">\(B\text{,}\)</span> <span class="process-math">\(|A+B| \le |A| + |B|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-triangle-inequality-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 45: Triangle Inequality"><a tabindex="-1" href="#thm-triangle-inequality" title="Copy heading and permalink for Theorem 45: Triangle Inequality" aria-label="Copy heading and permalink for Theorem 45: Triangle Inequality">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 51: Triangle Inequality"><a tabindex="-1" href="#thm-triangle-inequality" title="Copy heading and permalink for Theorem 51: Triangle Inequality" aria-label="Copy heading and permalink for Theorem 51: Triangle Inequality">🔗</a></div>
 </article>
 <div class="para logical" id="handout-limit-proofs-7-8">
 <div class="para">In the snack example, let <span class="process-math">\(x\)</span> be your cost and <span class="process-math">\(y\)</span> be your friend’s cost. The agreement says <span class="process-math">\(|x-3| \lt 0.10\)</span> and <span class="process-math">\(|y-3| \lt 0.10\text{.}\)</span> The distance of the total from <span class="process-math">\(\$6\)</span> is</div>
@@ -521,21 +530,21 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="theorem theorem-like" id="thm-limit-sum"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">46</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Sum.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">52</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Sum.</span>
 </h3>
 <div class="para" id="thm-limit-sum-2-1">If <span class="process-math">\(\displaystyle \lim_{x \to a} f(x) = L\)</span> and <span class="process-math">\(\displaystyle \lim_{x \to a} g(x) = M\text{,}\)</span> then <span class="process-math">\(\displaystyle \lim_{x \to a} \left[f(x)+g(x)\right] = L+M\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-sum-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 46: Limit of a Sum"><a tabindex="-1" href="#thm-limit-sum" title="Copy heading and permalink for Theorem 46: Limit of a Sum" aria-label="Copy heading and permalink for Theorem 46: Limit of a Sum">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 52: Limit of a Sum"><a tabindex="-1" href="#thm-limit-sum" title="Copy heading and permalink for Theorem 52: Limit of a Sum" aria-label="Copy heading and permalink for Theorem 52: Limit of a Sum">🔗</a></div>
 </article>
 <article class="remark remark-like" id="handout-limit-proofs-7-10"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">47</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">53</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-7-10-2">Given <span class="process-math">\(\epsilon\text{,}\)</span> use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule for <span class="process-math">\(f(x)\)</span> with the tolerance <span class="process-math">\(\frac{\epsilon}{2}\)</span> to get <span class="process-math">\(\delta_1\text{.}\)</span> Use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule for <span class="process-math">\(g(x)\)</span> with the tolerance <span class="process-math">\(\frac{\epsilon}{2}\)</span> to get <span class="process-math">\(\delta_2\text{.}\)</span> The rule for the sum uses <span class="process-math">\(\delta = \min(\delta_1, \delta_2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-10-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 47: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-10" title="Copy heading and permalink for Remark 47: Finding \delta" aria-label="Copy heading and permalink for Remark 47: Finding \delta">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 53: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-10" title="Copy heading and permalink for Remark 53: Finding \delta" aria-label="Copy heading and permalink for Remark 53: Finding \delta">🔗</a></div>
 </article>
 <details id="handout-limit-proofs-7-11" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-sum" class="xref" data-knowl="./knowl/xref/thm-limit-sum.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 46: Limit of a Sum">Theorem 46</a>)</h3></summary>
+<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-sum" class="xref" data-knowl="./knowl/xref/thm-limit-sum.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 52: Limit of a Sum">Theorem 52</a>)</h3></summary>
 <article class="hiddenproof knowl__content">
 <div class="para logical" id="handout-limit-proofs-7-11-1">
 <div class="para">Let <span class="process-math">\(\epsilon \gt 0\text{.}\)</span> Because <span class="process-math">\(\displaystyle \lim_{x \to a} f(x)=L\text{,}\)</span> choose <span class="process-math">\(\delta_1\)</span> so that if <span class="process-math">\(0 \lt |x-a| \lt \delta_1\text{,}\)</span> <span class="process-math">\(|f(x)-L| \lt \frac{\epsilon}{2}\text{.}\)</span> Because <span class="process-math">\(\displaystyle \lim_{x \to a} g(x)=M\text{,}\)</span> choose <span class="process-math">\(\delta_2\)</span> so that if <span class="process-math">\(0 \lt |x-a| \lt \delta_2\text{,}\)</span> <span class="process-math">\(|g(x)-M| \lt \frac{\epsilon}{2}\text{.}\)</span> Let <span class="process-math">\(\delta = \min(\delta_1, \delta_2)\text{.}\)</span> If <span class="process-math">\(0 \lt |x-a| \lt \delta\text{,}\)</span> then <span class="process-math">\(|x-a| \lt \delta_1\)</span> and <span class="process-math">\(|x-a| \lt \delta_2\text{,}\)</span> so <span class="process-math">\(|f(x)-L| \lt \frac{\epsilon}{2}\)</span> and <span class="process-math">\(|g(x)-M| \lt \frac{\epsilon}{2}\text{.}\)</span> By the triangle inequality with <span class="process-math">\(A = f(x)-L\)</span> and <span class="process-math">\(B = g(x)-M\text{,}\)</span>
@@ -553,21 +562,21 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Proof 2"><a tabindex="-1" href="#handout-limit-proofs-7-11" title="Copy heading and permalink for Proof 2" aria-label="Copy heading and permalink for Proof 2">🔗</a></div>
 </article></details>
 <article class="theorem theorem-like" id="thm-limit-product"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">48</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Product.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">54</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Product.</span>
 </h3>
 <div class="para" id="thm-limit-product-2-1">If <span class="process-math">\(\displaystyle \lim_{x \to a} f(x) = L\)</span> and <span class="process-math">\(\displaystyle \lim_{x \to a} g(x) = M\text{,}\)</span> then <span class="process-math">\(\displaystyle \lim_{x \to a} \left[f(x)\,g(x)\right] = LM\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-product-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 48: Limit of a Product"><a tabindex="-1" href="#thm-limit-product" title="Copy heading and permalink for Theorem 48: Limit of a Product" aria-label="Copy heading and permalink for Theorem 48: Limit of a Product">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 54: Limit of a Product"><a tabindex="-1" href="#thm-limit-product" title="Copy heading and permalink for Theorem 54: Limit of a Product" aria-label="Copy heading and permalink for Theorem 54: Limit of a Product">🔗</a></div>
 </article>
 <article class="remark remark-like" id="handout-limit-proofs-7-13"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">49</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">55</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-7-13-2">Given <span class="process-math">\(\epsilon\text{,}\)</span> use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule for <span class="process-math">\(f(x)\)</span> with the tolerance <span class="process-math">\(\min\left(1, \frac{\epsilon}{2(|M|+1)}\right)\)</span> to get <span class="process-math">\(\delta_1\text{.}\)</span> Use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule for <span class="process-math">\(g(x)\)</span> with the tolerance <span class="process-math">\(\frac{\epsilon}{2(|L|+1)}\)</span> to get <span class="process-math">\(\delta_2\text{.}\)</span> The rule for the product uses <span class="process-math">\(\delta = \min(\delta_1, \delta_2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-13-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 49: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-13" title="Copy heading and permalink for Remark 49: Finding \delta" aria-label="Copy heading and permalink for Remark 49: Finding \delta">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 55: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-13" title="Copy heading and permalink for Remark 55: Finding \delta" aria-label="Copy heading and permalink for Remark 55: Finding \delta">🔗</a></div>
 </article>
 <details id="handout-limit-proofs-7-14" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-product" class="xref" data-knowl="./knowl/xref/thm-limit-product.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 48: Limit of a Product">Theorem 48</a>)</h3></summary>
+<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-product" class="xref" data-knowl="./knowl/xref/thm-limit-product.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 54: Limit of a Product">Theorem 54</a>)</h3></summary>
 <article class="hiddenproof knowl__content">
 <div class="para logical" id="handout-limit-proofs-7-14-1">
 <div class="para">Let <span class="process-math">\(\epsilon \gt 0\text{.}\)</span> We will be rewriting <span class="process-math">\(f(x)g(x) - LM\)</span> so that we replace one function by its limit at a time:</div>
@@ -605,21 +614,21 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Proof 3"><a tabindex="-1" href="#handout-limit-proofs-7-14" title="Copy heading and permalink for Proof 3" aria-label="Copy heading and permalink for Proof 3">🔗</a></div>
 </article></details>
 <article class="theorem theorem-like" id="thm-limit-reciprocal"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">50</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Reciprocal.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">56</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Reciprocal.</span>
 </h3>
 <div class="para" id="thm-limit-reciprocal-2-1">If <span class="process-math">\(\displaystyle \lim_{x \to a} f(x) = L\)</span> and <span class="process-math">\(L \ne 0\text{,}\)</span> then <span class="process-math">\(\displaystyle \lim_{x \to a} \frac{1}{f(x)} = \frac{1}{L}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-reciprocal-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 50: Limit of a Reciprocal"><a tabindex="-1" href="#thm-limit-reciprocal" title="Copy heading and permalink for Theorem 50: Limit of a Reciprocal" aria-label="Copy heading and permalink for Theorem 50: Limit of a Reciprocal">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 56: Limit of a Reciprocal"><a tabindex="-1" href="#thm-limit-reciprocal" title="Copy heading and permalink for Theorem 56: Limit of a Reciprocal" aria-label="Copy heading and permalink for Theorem 56: Limit of a Reciprocal">🔗</a></div>
 </article>
 <article class="remark remark-like" id="handout-limit-proofs-7-16"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">51</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">57</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding <span class="process-math">\(\delta\)</span>.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-7-16-2">Given <span class="process-math">\(\epsilon\text{,}\)</span> use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rule for <span class="process-math">\(f(x)\)</span> with the tolerance <span class="process-math">\(\min\left(\frac{|L|}{2}, \frac{\epsilon L^2}{2}\right)\)</span> to get <span class="process-math">\(\delta\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-16-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 51: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-16" title="Copy heading and permalink for Remark 51: Finding \delta" aria-label="Copy heading and permalink for Remark 51: Finding \delta">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 57: Finding \delta"><a tabindex="-1" href="#handout-limit-proofs-7-16" title="Copy heading and permalink for Remark 57: Finding \delta" aria-label="Copy heading and permalink for Remark 57: Finding \delta">🔗</a></div>
 </article>
 <details id="handout-limit-proofs-7-17" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-reciprocal" class="xref" data-knowl="./knowl/xref/thm-limit-reciprocal.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 50: Limit of a Reciprocal">Theorem 50</a>)</h3></summary>
+<span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span> (<a href="handout-limit-proofs.html#thm-limit-reciprocal" class="xref" data-knowl="./knowl/xref/thm-limit-reciprocal.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 56: Limit of a Reciprocal">Theorem 56</a>)</h3></summary>
 <article class="hiddenproof knowl__content">
 <div class="para" id="handout-limit-proofs-7-17-1">Let <span class="process-math">\(\epsilon \gt 0\text{.}\)</span> Because <span class="process-math">\(\displaystyle \lim_{x \to a}f(x) = L\text{,}\)</span> choose <span class="process-math">\(\delta \gt 0\)</span> so that <span class="process-math">\(|f(x)-L| \lt \min\left(\frac{|L|}{2}, \frac{\epsilon L^2}{2}\right)\)</span> whenever <span class="process-math">\(0 \lt |x-a| \lt \delta\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-17-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -646,18 +655,18 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Proof 4"><a tabindex="-1" href="#handout-limit-proofs-7-17" title="Copy heading and permalink for Proof 4" aria-label="Copy heading and permalink for Proof 4">🔗</a></div>
 </article></details>
 <article class="theorem theorem-like" id="thm-limit-quotient"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">52</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Quotient.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">58</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Limit of a Quotient.</span>
 </h3>
 <div class="para" id="thm-limit-quotient-2-1">If <span class="process-math">\(\displaystyle \lim_{x \to a} f(x) = L\)</span> and <span class="process-math">\(\displaystyle \lim_{x \to a} g(x) = M\)</span> and <span class="process-math">\(M \ne 0\text{,}\)</span> then <span class="process-math">\(\displaystyle \lim_{x \to a} \frac{f(x)}{g(x)} = \frac{L}{M}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-limit-quotient-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 52: Limit of a Quotient"><a tabindex="-1" href="#thm-limit-quotient" title="Copy heading and permalink for Theorem 52: Limit of a Quotient" aria-label="Copy heading and permalink for Theorem 52: Limit of a Quotient">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 58: Limit of a Quotient"><a tabindex="-1" href="#thm-limit-quotient" title="Copy heading and permalink for Theorem 58: Limit of a Quotient" aria-label="Copy heading and permalink for Theorem 58: Limit of a Quotient">🔗</a></div>
 </article>
 <article class="remark remark-like" id="handout-limit-proofs-7-19"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">53</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">No Need for <span class="process-math">\(\delta\)</span>.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">59</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">No Need for <span class="process-math">\(\delta\)</span>.</span>
 </h3>
 <div class="para" id="handout-limit-proofs-7-19-2">This theorem can actually be proved based on earlier rules rather than requiring that we use the <span class="process-math">\(\epsilon\)</span>-<span class="process-math">\(\delta\)</span> rules for limits because a quotient <span class="process-math">\(f(x)/g(x)\)</span> is the same as a product of <span class="process-math">\(f(x)\)</span> with a reciprocal <span class="process-math">\(1/g(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#handout-limit-proofs-7-19-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 53: No Need for \delta"><a tabindex="-1" href="#handout-limit-proofs-7-19" title="Copy heading and permalink for Remark 53: No Need for \delta" aria-label="Copy heading and permalink for Remark 53: No Need for \delta">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 59: No Need for \delta"><a tabindex="-1" href="#handout-limit-proofs-7-19" title="Copy heading and permalink for Remark 59: No Need for \delta" aria-label="Copy heading and permalink for Remark 59: No Need for \delta">🔗</a></div>
 </article>
 <details id="handout-limit-proofs-7-20" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
 <article class="hiddenproof knowl__content">

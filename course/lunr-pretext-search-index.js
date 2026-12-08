@@ -334,6 +334,87 @@ var ptx_lunr_docs = [
   "body": " A4   Find the global maximum and the global minimum of on the interval , if they exist. For each one that exists, state the value of the extreme and the -value where it occurs.    The interval is not closed, so the Extreme Value Theorem does not guarantee that both extremes exist. We find the range of the function on the interval and then decide.  We find the critical points: . The derivative is zero at and . Only lies in , so we ignore .  The end point is included, so we use the function value . The end point is not included, so we cannot use . Instead we use a limit.      Why it matters  -value     included end point      critical point      excluded end point  (as a limit only)    The highest value is , and it is reached at . The lowest value, , is only a limit as approaches from the left. The range is .  The global maximum is , which occurs at . There is no global minimum. The function is decreasing on , so for every in the interval there is another -value closer to with a lower output, and the value is never reached.   "
 },
 {
+  "id": "notes-week-14-15",
+  "level": "1",
+  "url": "notes-week-14-15.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 14 and Week 15",
+  "body": " Week 14 and Week 15   During these weeks, we defined the derivative as a limit and used that definition to compute derivatives and to decide when a derivative exists. We then developed rules for differentiating sums, products, quotients, powers, and compositions. Finally, we applied those rules to formulas involving unspecified functions and to related rates.    D1 Differentiability at a Point   D1  I can characterize differentiability at various points based on a graph and a piecewise-defined function.   Note: the assessment will focus on piecewise-defined formulas.  What do I need to understand?   To be differentiable at means that exists, meaning that the limit defining exists.    A function must be continuous at a point before it can be differentiable there.  Evaluate the left and right limits of at the point in question.  Evaluate the function value and determine whether it matches the limits.  If the function is not continuous at , then it is not differentiable there.      When a function is continuous at and we know for and for , we also need to check whether the limits of from the two sides agree.   If , then equals that common value.    If the one-sided limits do not agree, then is undefined. This corresponds to the graph having a corner at rather than a single tangent line.         D1   Determine whether exists, and if so, state its value.     First, evaluate the function at . Since satisfies , we use the formula : .  Next, find the one-sided limits of . To the left of the formula is , and to the right it is . Both limits equal , so is continuous at .  Now that we know is continuous, we differentiate each formula on its own side: .  Then find the one-sided limits of .    Conclusion: the function is continuous at and the one-sided limits of agree, so exists and .     D1   Determine whether exists, and if so, state its value.     First, evaluate the function at . Since satisfies , we use the formula : .  Next, find the one-sided limits of . To the left of the formula is , and to the right it is . Both limits equal , so is continuous at .  Now that we know is continuous, we differentiate each formula on its own side: .  Then find the one-sided limits of .    Conclusion: the function is continuous at , but the one-sided limits of do not agree since . Therefore does not exist. The graph has a corner at .      D2 The Definition of the Derivative   D2  I can apply the definition of the derivative to polynomial and algebraic functions (involving root or quotient).   Note: the assessment will only include polynomials or quotients.  What do I need to understand?   You must memorize and be able to use the definition of the derivative, .    To use the definition:  Identify .  Substitute for every to find , and then expand.   Use the formulas for and to simplify .   Factor out of the numerator and cancel it with the in the denominator.  Take the limit as .  Compare the result with the that you find using the derivative rules.        D2   For , use the definition of the derivative to compute .    Substitute for every and expand.   When we subtract , the entire formula for is being subtracted. We must put it in parentheses so that the negative sign is distributed to every term. Without the parentheses, the last term would wrongly be instead of , and the terms would not cancel.  Now take the limit. This agrees with the derivative rules, which give .     D2   For , use the definition of the derivative to compute .    Substitute for every and expand.   To combine the two fractions in , we need a common denominator . The two denominators, and , look similar but they are not the same. We multiply the top and bottom of each fraction by the other fraction's denominator.   Next, distribute the terms in the numerator and subtract. Keep the second product in parentheses until the negative sign has been distributed.   Dividing by cancels the factor of in the numerator.   Now take the limit. This agrees with the quotient rule: .      D4 Applying Derivative Rules   D4  I can apply derivative rules to find the derivative of polynomial and rational functions, and of a composition involving powers.   What do I need to understand?   The rules of differentiation from :  Sum Rule:   Constant Multiple Rule:  for any constant  Product Rule:   Reciprocal Rule:   Quotient Rule:   Chain Rule:       We also use the power rule , . A square root is actually a power of , and a cube root is a power of .    To determine which rule to use, look at the formula and deconstruct it as a combination of two functions (outcome F3). The last operation tells us which combination we have, and that tells us which rule we need.      D4   Compute .    The last operation is a subtraction, so we differentiate each term separately.  The first term, , is a product. Its second factor, , is a composition, so it needs the chain rule: . The product rule then gives .  The second term is a quotient, so we use the quotient rule: .  Subtracting the second derivative from the first, .      D5 Derivative Rules with Abstract Functions   D5  I can apply derivative rules in an abstract setting to calculate a general derivative and its value at a point.   What do I need to understand?   Use exactly the same rules as before. This time, whenever some other function appears, such as or , we represent its derivative using prime notation.    For example, requires the chain rule with outer function and inner formula , so .    When evaluating the formula at a point, substitute the value for everywhere it appears, exactly as it appears, before evaluating any functions.    For example, if and we need , we evaluate using to get .      D5   Suppose is a function with the following values of and of its derivative .                      Define . Find and use it to determine .    The last operation is a product of and . The second factor is a composition with the power as the outer function and inside, so . By the product rule, .  Now substitute everywhere appears, and then use and .      "
+},
+{
+  "id": "notes-week-14-15-3-4",
+  "level": "2",
+  "url": "notes-week-14-15.html#notes-week-14-15-3-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "differentiable corner "
+},
+{
+  "id": "D1-checkpoint-equal-slopes",
+  "level": "2",
+  "url": "notes-week-14-15.html#D1-checkpoint-equal-slopes",
+  "type": "Checkpoint",
+  "number": "22",
+  "title": "D1.",
+  "body": " D1   Determine whether exists, and if so, state its value.     First, evaluate the function at . Since satisfies , we use the formula : .  Next, find the one-sided limits of . To the left of the formula is , and to the right it is . Both limits equal , so is continuous at .  Now that we know is continuous, we differentiate each formula on its own side: .  Then find the one-sided limits of .    Conclusion: the function is continuous at and the one-sided limits of agree, so exists and .   "
+},
+{
+  "id": "D1-checkpoint-corner",
+  "level": "2",
+  "url": "notes-week-14-15.html#D1-checkpoint-corner",
+  "type": "Checkpoint",
+  "number": "23",
+  "title": "D1.",
+  "body": " D1   Determine whether exists, and if so, state its value.     First, evaluate the function at . Since satisfies , we use the formula : .  Next, find the one-sided limits of . To the left of the formula is , and to the right it is . Both limits equal , so is continuous at .  Now that we know is continuous, we differentiate each formula on its own side: .  Then find the one-sided limits of .    Conclusion: the function is continuous at , but the one-sided limits of do not agree since . Therefore does not exist. The graph has a corner at .   "
+},
+{
+  "id": "D2-checkpoint-polynomial",
+  "level": "2",
+  "url": "notes-week-14-15.html#D2-checkpoint-polynomial",
+  "type": "Checkpoint",
+  "number": "24",
+  "title": "D2.",
+  "body": " D2   For , use the definition of the derivative to compute .    Substitute for every and expand.   When we subtract , the entire formula for is being subtracted. We must put it in parentheses so that the negative sign is distributed to every term. Without the parentheses, the last term would wrongly be instead of , and the terms would not cancel.  Now take the limit. This agrees with the derivative rules, which give .   "
+},
+{
+  "id": "D2-checkpoint-rational",
+  "level": "2",
+  "url": "notes-week-14-15.html#D2-checkpoint-rational",
+  "type": "Checkpoint",
+  "number": "25",
+  "title": "D2.",
+  "body": " D2   For , use the definition of the derivative to compute .    Substitute for every and expand.   To combine the two fractions in , we need a common denominator . The two denominators, and , look similar but they are not the same. We multiply the top and bottom of each fraction by the other fraction's denominator.   Next, distribute the terms in the numerator and subtract. Keep the second product in parentheses until the negative sign has been distributed.   Dividing by cancels the factor of in the numerator.   Now take the limit. This agrees with the quotient rule: .   "
+},
+{
+  "id": "notes-week-14-15-5-3",
+  "level": "2",
+  "url": "notes-week-14-15.html#notes-week-14-15-5-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sum Rule: Constant Multiple Rule: Product Rule: Reciprocal Rule: Quotient Rule: Chain Rule: power rule "
+},
+{
+  "id": "D4-checkpoint",
+  "level": "2",
+  "url": "notes-week-14-15.html#D4-checkpoint",
+  "type": "Checkpoint",
+  "number": "26",
+  "title": "D4.",
+  "body": " D4   Compute .    The last operation is a subtraction, so we differentiate each term separately.  The first term, , is a product. Its second factor, , is a composition, so it needs the chain rule: . The product rule then gives .  The second term is a quotient, so we use the quotient rule: .  Subtracting the second derivative from the first, .   "
+},
+{
+  "id": "D5-checkpoint",
+  "level": "2",
+  "url": "notes-week-14-15.html#D5-checkpoint",
+  "type": "Checkpoint",
+  "number": "27",
+  "title": "D5.",
+  "body": " D5   Suppose is a function with the following values of and of its derivative .                      Define . Find and use it to determine .    The last operation is a product of and . The second factor is a composition with the power as the outer function and inside, so . By the product rule, .  Now substitute everywhere appears, and then use and .    "
+},
+{
   "id": "activity-linear-relations-slope",
   "level": "1",
   "url": "activity-linear-relations-slope.html",
@@ -383,7 +464,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "activity-linear-relations-slope.html#def-slope-point-slope",
   "type": "Definition",
-  "number": "22",
+  "number": "28",
   "title": "",
   "body": "  The constant rate you found in Model 2 is called the slope of the relation, or its average rate of change . The equation you built in Task 4 has the same structure as called point-slope form , where is any known point on the relation and is the slope. It says exactly what you wrote: a new value equals a starting value plus the slope times how far you've moved from that starting point.   "
 },
@@ -887,7 +968,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "activity-inverse-functions.html#def-inverse-function",
   "type": "Definition",
-  "number": "25",
+  "number": "31",
   "title": "Inverse function.",
   "body": " Inverse function   For a given function , the function is the inverse function to if   for every in the domain of , and  for every in the domain of .    "
 },
@@ -1193,7 +1274,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#def-handout-limit",
   "type": "Definition",
-  "number": "34",
+  "number": "40",
   "title": "Limit.",
   "body": " Limit    means that for every there exists a such that .   "
 },
@@ -1202,7 +1283,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-3-4",
   "type": "Remark",
-  "number": "35",
+  "number": "41",
   "title": "Strategy.",
   "body": " Strategy  A proof states the value or method to find as soon as we state we are given the value of . In practice, we have to work backward on scratch paper. We start from the desired output inequality and rewrite it so that the expression appears, usually by factoring. The value is usually multiplied by some value or formula which we need to bound so that we get some multiple of . We choose our value of so that when multiplying by this bound we stay smaller than . Then we return to the actual proof and proceed forward, beginning with , stating , assuming and ending with .  "
 },
@@ -1211,7 +1292,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#ex-handout-limit-linear",
   "type": "Example",
-  "number": "36",
+  "number": "42",
   "title": "A Linear Function.",
   "body": " A Linear Function   Prove .     Scratch work. We want . Simplifying the left side means we want . We will be choosing and know that , which will then be multiplied by 2. This suggests we want .   Let and choose . If , then . Since was arbitrary, the limit statement is true.    "
 },
@@ -1220,7 +1301,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#ex-handout-limit-quadratic",
   "type": "Example",
-  "number": "37",
+  "number": "43",
   "title": "A Quadratic Function.",
   "body": " A Quadratic Function   Prove .     Scratch work. We want . Factoring gives . The factor is not constant, so we bound it. If we require , then we will work with , then and , so . Then , and we need . This suggests we also need . We meet both of our requirements by choosing .   Let and choose . If , we know that and . Because , we know . Together, we now know . Since was arbitrary, the limit statement is true.    "
 },
@@ -1238,7 +1319,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-constant",
   "type": "Theorem",
-  "number": "38",
+  "number": "44",
   "title": "Limit of a Constant.",
   "body": " Limit of a Constant   For any constant , .    Let . Any positive works, so choose . If , then .   "
 },
@@ -1247,7 +1328,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-identity",
   "type": "Theorem",
-  "number": "39",
+  "number": "45",
   "title": "Limit of the Identity Function.",
   "body": " Limit of the Identity Function    .    Let and choose . If , then .   "
 },
@@ -1256,7 +1337,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-linear",
   "type": "Theorem",
-  "number": "40",
+  "number": "46",
   "title": "Limit of a Linear Function.",
   "body": " Limit of a Linear Function   For constants and , .    Let and choose . If , then .   "
 },
@@ -1265,7 +1346,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-6-5",
   "type": "Remark",
-  "number": "41",
+  "number": "47",
   "title": "Continuity.",
   "body": " Continuity  In each of these results the value of the limit is the same as the value of the function at . For the constant function the value is , for the identity function the value is , and for the linear function the value is . This means that these elementary functions are continuous at every point .  "
 },
@@ -1274,7 +1355,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-scalar-multiple",
   "type": "Theorem",
-  "number": "42",
+  "number": "48",
   "title": "Limit of a Scalar Multiple.",
   "body": " Limit of a Scalar Multiple   If and is a constant, then .   "
 },
@@ -1283,7 +1364,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-7-4",
   "type": "Remark",
-  "number": "43",
+  "number": "49",
   "title": "Finding <span class=\"process-math\">\\(\\delta\\)<\/span>.",
   "body": " Finding  Given , use the - rule for with the tolerance to get .  "
 },
@@ -1301,7 +1382,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#ex-handout-snacks",
   "type": "Example",
-  "number": "44",
+  "number": "50",
   "title": "Buying Snacks.",
   "body": " Buying Snacks   You and a friend are buying snacks. You are supposed to buy of snacks and your friend is supposed to buy of snacks, but prices vary slightly so it is hard to be exact. You agree in advance that you will each stay within of your target. How far away can the total combined cost be from ?    Each of you are going to be spending a value between $2.90 and $3.10. The cheapest scenario is that you each spend $2.90 for a total cost of $5.80. The most expensive scenario results in a total cost of $6.20. The total error can be as large as $0.20.   "
 },
@@ -1310,7 +1391,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-triangle-inequality",
   "type": "Theorem",
-  "number": "45",
+  "number": "51",
   "title": "Triangle Inequality.",
   "body": " Triangle Inequality   For any values and , .   "
 },
@@ -1319,7 +1400,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-sum",
   "type": "Theorem",
-  "number": "46",
+  "number": "52",
   "title": "Limit of a Sum.",
   "body": " Limit of a Sum   If and , then .   "
 },
@@ -1328,7 +1409,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-7-10",
   "type": "Remark",
-  "number": "47",
+  "number": "53",
   "title": "Finding <span class=\"process-math\">\\(\\delta\\)<\/span>.",
   "body": " Finding  Given , use the - rule for with the tolerance to get . Use the - rule for with the tolerance to get . The rule for the sum uses .  "
 },
@@ -1346,7 +1427,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-product",
   "type": "Theorem",
-  "number": "48",
+  "number": "54",
   "title": "Limit of a Product.",
   "body": " Limit of a Product   If and , then .   "
 },
@@ -1355,7 +1436,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-7-13",
   "type": "Remark",
-  "number": "49",
+  "number": "55",
   "title": "Finding <span class=\"process-math\">\\(\\delta\\)<\/span>.",
   "body": " Finding  Given , use the - rule for with the tolerance to get . Use the - rule for with the tolerance to get . The rule for the product uses .  "
 },
@@ -1373,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-reciprocal",
   "type": "Theorem",
-  "number": "50",
+  "number": "56",
   "title": "Limit of a Reciprocal.",
   "body": " Limit of a Reciprocal   If and , then .   "
 },
@@ -1382,7 +1463,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-7-16",
   "type": "Remark",
-  "number": "51",
+  "number": "57",
   "title": "Finding <span class=\"process-math\">\\(\\delta\\)<\/span>.",
   "body": " Finding  Given , use the - rule for with the tolerance to get .  "
 },
@@ -1400,7 +1481,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#thm-limit-quotient",
   "type": "Theorem",
-  "number": "52",
+  "number": "58",
   "title": "Limit of a Quotient.",
   "body": " Limit of a Quotient   If and and , then .   "
 },
@@ -1409,7 +1490,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-limit-proofs.html#handout-limit-proofs-7-19",
   "type": "Remark",
-  "number": "53",
+  "number": "59",
   "title": "No Need for <span class=\"process-math\">\\(\\delta\\)<\/span>.",
   "body": " No Need for  This theorem can actually be proved based on earlier rules rather than requiring that we use the - rules for limits because a quotient is the same as a product of with a reciprocal .  "
 },
@@ -1760,7 +1841,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-change-goes-to-zero",
   "type": "Theorem",
-  "number": "64",
+  "number": "70",
   "title": "Changes Shrink to Zero.",
   "body": " Changes Shrink to Zero   If exists, then . Likewise, if exists, then .    Since in a difference quotient, we can write . By the limit rule for products, . The same argument works for .   "
 },
@@ -1778,7 +1859,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-derivative-sum",
   "type": "Theorem",
-  "number": "65",
+  "number": "71",
   "title": "Sum Rule.",
   "body": " Sum Rule        Let . The difference quotient of uses , so . By the limit rule for sums, .   "
 },
@@ -1787,7 +1868,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-derivative-constant-multiple",
   "type": "Theorem",
-  "number": "66",
+  "number": "72",
   "title": "Constant Multiple Rule.",
   "body": " Constant Multiple Rule   For any constant , .    Let . Then , so . By the limit rule for constant multiples, .   "
 },
@@ -1796,7 +1877,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#handout-derivative-rules-5-3",
   "type": "Remark",
-  "number": "67",
+  "number": "73",
   "title": "Subtraction.",
   "body": " Subtraction  Taking and then applying the sum rule gives the difference rule .  "
 },
@@ -1805,7 +1886,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-derivative-product",
   "type": "Theorem",
-  "number": "68",
+  "number": "74",
   "title": "Product Rule.",
   "body": " Product Rule        Let . Substituting and , and multiplying out, . Subtracting removes the first term, so .  Now take the limit of each of the three terms, using the limit rules for sums and products. The functions and do not depend on , so they act as constants. The first two terms have limits and . For the third term, by while , so . Therefore .   "
 },
@@ -1814,7 +1895,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#handout-derivative-rules-6-4",
   "type": "Remark",
-  "number": "69",
+  "number": "75",
   "title": "Where the Two Terms Come From.",
   "body": " Where the Two Terms Come From  The product changes because changes while stays put, and because changes while stays put. Those are the terms and . The term is the change from both changing together, and it is so small compared with that it disappears in the limit.  "
 },
@@ -1823,7 +1904,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-derivative-reciprocal",
   "type": "Theorem",
-  "number": "70",
+  "number": "76",
   "title": "Reciprocal Rule.",
   "body": " Reciprocal Rule   If , then .    Let . Then . Subtracting the two fractions over a common denominator, . Dividing by gives the difference quotient .  Now take the limit. The first factor has limit . By , , so . Since , the limit rule for reciprocals and products applies to the second factor, and its limit is . Therefore .   "
 },
@@ -1832,7 +1913,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-derivative-quotient",
   "type": "Theorem",
-  "number": "71",
+  "number": "77",
   "title": "Quotient Rule.",
   "body": " Quotient Rule   If , then .   "
 },
@@ -1841,7 +1922,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#handout-derivative-rules-8-3",
   "type": "Remark",
-  "number": "72",
+  "number": "78",
   "title": "No New Limit Needed.",
   "body": " No New Limit Needed  As with the limit rule for quotients, this rule follows from earlier rules because is the product of with the reciprocal .  "
 },
@@ -1868,7 +1949,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#thm-derivative-chain",
   "type": "Theorem",
-  "number": "73",
+  "number": "79",
   "title": "Chain Rule.",
   "body": " Chain Rule   If has a derivative at and has a derivative at , then .   "
 },
@@ -1877,7 +1958,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-derivative-rules.html#ex-handout-chain-sample",
   "type": "Example",
-  "number": "74",
+  "number": "80",
   "title": "Using the Chain Rule.",
   "body": " Using the Chain Rule   Find the derivative of .    The inner function is and the outer function is . Their derivatives are and . Evaluating at the inner function and multiplying by , .   "
 },
